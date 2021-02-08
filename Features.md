@@ -1,3 +1,4 @@
+## Auto Clicker
 * Anzahl der Wiederholungen für alle Bereiche wie Dungeon, Kampagne etc.
 * Zu erreichende Eventpunkte
 * Zu erreichende Potions  
