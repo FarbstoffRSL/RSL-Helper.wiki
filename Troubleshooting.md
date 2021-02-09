@@ -1,5 +1,10 @@
 ### Memory Leak
-Lorem Ipsum 
+**Grund:**  
+Unbekannt  
+  
+**Lösung:**  
+Unbekannt  
+  
 
 ## [FireDAC][Phys][SQLite] ERROR: unable to open database file.
 **Grund:**  
