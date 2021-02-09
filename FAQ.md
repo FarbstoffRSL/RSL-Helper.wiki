@@ -10,3 +10,29 @@ Das liegt an der den Updates die von Plarium kommen. Immer wenn ein neues Update
 
 ## Warum springt das Raid-Fenster in den Vordergrund wenn ich Artefakt-Verkauf aktiviere?
 Normal hat der Raid Client eingebaute Tastenkürzel mit denen viele Sachen gemacht werden können wir zb. in den Fenstern hin und her springen, Auto an und aus schalten, Skills der Champs auswählen die genutzt werden sollen usw. Leider gibt es für die Artikel Verkaufen Funktion kein solchen Shortcut. Somit muss hier der Mausklick simuliert werden. Aus diesem Grund öffnet sich das Fenster, die Maus springt an entsprechende Stelle im Fenster und führt die benötigten Clicks aus. Deshalb wird, wenn man Verkaufen an hat, die Maus benötigt und darum springt das Fenster in den Fordergrund.
+
+## Kann man RSL-Helper mit einem Microsoft-Online Konto nutzen?
+Ja, Ihr Müsst in die "Computerverwaltung" gehen, dann in die "Lokalen Benutzer und Gruppen". 
+Dort sollte im Ordner "Benutzer" euer Account stehen, den Ihr aktuell nutzt. 
+
+Dieser muss im Ordner "Gruppen" in der Gruppe "Administratoren" hinzugefügt werden, damit Ihr die Rechte bekommt. 
+Danach einmal den Rechner neustarten und erneut versuchen. 
+
+**Solltet Ihr aus fehlenden Rechten euren Account nicht hinzufügen können führt vorher dieses aus um euch eine lokales Adminkonto einzurichten**  
+### Windows 10 Home Admin-Konto aktivieren
+Unter Windows 10 Home existiert der Eintrag in der Computerverwaltung nicht. Hier müssen Sie den Umweg über die Kommandozeile gehen. Der Umweg funktioniert natürlich auch unter Windows 10 Pro. Zur Aktivierung des Administrator-Kontos rufen Sie nach dem Drücken der "Windows"-Taste+X die Eingabeaufforderung (Administrator) bzw Powershell (Administrator) in aktuelleren Windows-10-Versionen auf. Dort geben Sie nun folgenden Befehl ein:
+
+```net user administrator /active:yes```
+
+Über
+
+```net user administrator [passwort]```
+
+können Sie das Admin-Konto auch mit einem Passwort schützen. Ersetzen Sie dabei ```[passwort]``` einfach durch das gewünschte Passwort.
+
+### Windows 10: Admin-Konto verwenden  
+Sobald Sie das Administrator-Konto aktiviert haben, können Sie sich über das neue Konto mit dem Benutzernamen **Administrator** als solcher auf dem Windows-10-Rechner anmelden. Sollten Sie das Admin-Konto mit einem Kennwort geschützt haben, dann müssen Sie dabei das festgelegte Kennwort bei der Anmeldung eingeben.  
+
+Wenn Sie das Administrator-Konto nicht mehr benötigen, dann können Sie es in der Eingabeaufforderung (Administrator) nach Eingabe des folgenden Befehls wieder deaktivieren:
+
+```net user administrator /active:no```
