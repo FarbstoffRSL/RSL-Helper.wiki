@@ -11,6 +11,10 @@ Das liegt an der den Updates die von Plarium kommen. Immer wenn ein neues Update
 ## Warum springt das Raid-Fenster in den Vordergrund wenn ich Artefakt-Verkauf aktiviere?
 Normal hat der Raid Client eingebaute Tastenkürzel mit denen viele Sachen gemacht werden können wir zb. in den Fenstern hin und her springen, Auto an und aus schalten, Skills der Champs auswählen die genutzt werden sollen usw. Leider gibt es für die Artikel Verkaufen Funktion kein solchen Shortcut. Somit muss hier der Mausklick simuliert werden. Aus diesem Grund öffnet sich das Fenster, die Maus springt an entsprechende Stelle im Fenster und führt die benötigten Clicks aus. Deshalb wird, wenn man Verkaufen an hat, die Maus benötigt und darum springt das Fenster in den Fordergrund.
 
+## Warum funktioniert AutoSell bei mir nicht?
+Wenn man die Funktion **AutoSell** verwenden möchte und sie anklickt, dann wird das Fenster auf eine bestimmte Größe gebracht.   
+Grund dafür ist, viele Spieler haben unterschiedliche Monitor-Größen. Somit wäre beim Klick auf die Verkaufsfläche immer eine andere Koordinate die richtige. Um das zu umgehen, wir der Client auf eine bestimmte Große gesetzt. So sind die Koordinaten in dem Fenster auf jedem Bildschirm gleich und ein sauber verkauf kann gewährleistet werden. Wenn du also diese Funktion verwendest, darfst du das Fenster (so lange er verkaufen soll) nicht Maximieren oder in eine andere Größe bringen. Wenn du die Größe ausversehen geändert hast, deaktiviere und aktiviere den Verkauf erneut.
+
 ## Kann man RSL-Helper mit einem Microsoft-Online Konto nutzen?
 Ja, Ihr Müsst in die "Computerverwaltung" gehen, dann in die "Lokalen Benutzer und Gruppen". 
 Dort sollte im Ordner "Benutzer" euer Account stehen, den Ihr aktuell nutzt. 
@@ -37,6 +41,3 @@ Wenn Sie das Administrator-Konto nicht mehr benötigen, dann können Sie es in d
 
 ```net user administrator /active:no```
 
-## Warum funktioniert AutoSell bei mir nicht?
-Wenn man die Funktion **AutoSell** verwenden möchte und sie anklickt, dann wird das Fenster auf eine bestimmte Größe gebracht.   
-Grund dafür ist, viele Spieler haben unterschiedliche Monitor-Größen. Somit wäre beim Klick auf die Verkaufsfläche immer eine andere Koordinate die richtige. Um das zu umgehen, wir der Client auf eine bestimmte Große gesetzt. So sind die Koordinaten in dem Fenster auf jedem Bildschirm gleich und ein sauber verkauf kann gewährleistet werden. Wenn du also diese Funktion verwendest, darfst du das Fenster (so lange er verkaufen soll) nicht Maximieren oder in eine andere Größe bringen. Wenn du die Größe ausversehen geändert hast, deaktiviere und aktiviere den Verkauf erneut.
