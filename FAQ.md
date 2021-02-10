@@ -36,3 +36,7 @@ Sobald Sie das Administrator-Konto aktiviert haben, können Sie sich über das n
 Wenn Sie das Administrator-Konto nicht mehr benötigen, dann können Sie es in der Eingabeaufforderung (Administrator) nach Eingabe des folgenden Befehls wieder deaktivieren:
 
 ```net user administrator /active:no```
+
+## Warum funktioniert AutoSell bei mir nicht?
+Wenn man die Funktion **AutoSell** verwenden möchte und sie anklickt, dann wird das Fenster auf eine bestimmte Größe gebracht.   
+Grund dafür ist, viele Spieler haben unterschiedliche Monitor-Größen. Somit wäre beim Klick auf die Verkaufsfläche immer eine andere Koordinate die richtige. Um das zu umgehen, wir der Client auf eine bestimmte Große gesetzt. So sind die Koordinaten in dem Fenster auf jedem Bildschirm gleich und ein sauber verkauf kann gewährleistet werden. Wenn du also diese Funktion verwendest, darfst du das Fenster (so lange er verkaufen soll) nicht Maximieren oder in eine andere Größe bringen. Wenn du die Größe ausversehen geändert hast, deaktiviere und aktiviere den Verkauf erneut.
