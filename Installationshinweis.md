@@ -7,6 +7,7 @@ Sollte bereits eine Version des Helpers installiert sein,
 muss diese erst mittels der **uninstall.exe** deinstalliert werden. 
 
 Es empfiehlt sich den Plarium-Client vor allen Aktionen zu schließen.  
-Dazu entweder das Programm im Taskmanager oder unten aus der Taskleiste (Plarium Symbol) mit der rechten Maustaste anklicken und beenden. 
+Dazu entweder das Programm im Taskmanager beenden oder unten aus der Taskleiste (Plarium Symbol) mit der rechten Maustaste anklicken und beenden. 
+![howToClosePlariumClient](../../assets/RSLHelperClosePalrriumPlay.png?raw=true)
 
 *Dies soll in Zukunft nicht mehr nötig sein, doch bislang ist es notwendig damit die Software fehlerfrei funktioniert.*
