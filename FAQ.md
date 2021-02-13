@@ -13,7 +13,7 @@ Normal hat der Raid Client eingebaute Tastenkürzel mit denen viele Sachen gemac
 
 ## Warum funktioniert AutoSell bei mir nicht?
 Wenn man die Funktion **AutoSell** verwenden möchte und sie anklickt, dann wird das Fenster auf eine bestimmte Größe gebracht.   
-Grund dafür ist, viele Spieler haben unterschiedliche Monitor-Größen. Somit wäre beim Klick auf die Verkaufsfläche immer eine andere Koordinate die richtige. Um das zu umgehen, wir der Client auf eine bestimmte Große gesetzt. So sind die Koordinaten in dem Fenster auf jedem Bildschirm gleich und ein sauber verkauf kann gewährleistet werden. Wenn du also diese Funktion verwendest, darfst du das Fenster (so lange er verkaufen soll) nicht Maximieren oder in eine andere Größe bringen. Wenn du die Größe ausversehen geändert hast, deaktiviere und aktiviere den Verkauf erneut.
+Grund dafür ist, viele Spieler haben unterschiedliche Monitor-Größen. Somit wäre beim Klick auf die Verkaufsfläche immer eine andere Koordinate die richtige. Um das zu umgehen, wir der Client auf eine bestimmte Große gesetzt. So sind die Koordinaten in dem Fenster auf jedem Bildschirm gleich und ein sauber Verkauf kann gewährleistet werden. Wenn du also diese Funktion verwendest, darfst du das Fenster (so lange er verkaufen soll) nicht Maximieren oder in eine andere Größe bringen. Wenn du die Größe ausversehen geändert hast, deaktiviere und aktiviere den Verkauf erneut.
 
 ## Kann man RSL-Helper mit einem Microsoft-Online Konto nutzen?
 Ja, Ihr Müsst in die "Computerverwaltung" gehen, dann in die "Lokalen Benutzer und Gruppen". 
