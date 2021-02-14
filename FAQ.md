@@ -49,3 +49,13 @@ worauf sich ein weiteres Fenster öffnet. In diesem dann unten einen Haken bei *
 ![dpi_two](https://raw.githubusercontent.com/Dwza/Farbstoff-RSL-Helper/assets/EigenschaftenSetupRSLHelperDpi2.png)  
 Dann alles mit OK bestätigen und den Helper starten. Dann sollte das Skallierungsproblem keines mehr sein.
 
+## Wie starte ich den RSL Helper permanent als Admin?
+
+Mit der rechten Maustaste auf die RSL_Helper.exe klicken und auf den Tab **Kompatibilität** wechseln.  
+Dort dann auf **Programm als Administrator ausführen** klicken  
+
+![as_admin](https://raw.githubusercontent.com/Dwza/Farbstoff-RSL-Helper/assets/RSLHelperAsAdmin.png)  
+
+mit **OK** bestätigen.  
+Von nun an sollte das Programm immer als Admin gestartet werden.
+
