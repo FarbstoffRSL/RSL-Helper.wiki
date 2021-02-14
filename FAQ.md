@@ -10,6 +10,8 @@
 - [Wie starte ich den RSL Helper permanent als Admin?](#run_as_admin)
 
 
+***
+
 <a name="keine_daten"></a>
 ## Warum werden mir keine Daten im Helper angezeigt?
 Dies kann verschiedene Gründe haben.  
