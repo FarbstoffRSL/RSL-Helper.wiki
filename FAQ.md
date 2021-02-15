@@ -3,6 +3,7 @@
 - [Warum habe ich Raid.exe sehr oft in meiner Firewall?](#firewall_multi)
 - [Warum springt das Raid-Fenster in den Vordergrund wenn AutoSell aktiviert ist?](#autosell_springt)
 - [Warum funktioniert AutoSell bei mir nicht?](#autosell)
+- [Wie funktioniert das mit dem AutoSell](#howToAutosell)
 - [Kann man RSL-Helper mit einem Microsoft-Online Konto nutzen?](#microsoft)
     - [Windows 10 Home Admin-Konto aktivieren](#microsoft_admin)
     - [Windows 10: Admin-Konto verwenden ](#microsoft_admin_use)
@@ -33,6 +34,15 @@ Normal hat der Raid Client eingebaute Tastenkürzel mit denen viele Sachen gemac
 ## Warum funktioniert AutoSell bei mir nicht?
 Wenn man die Funktion **AutoSell** verwenden möchte und sie anklickt, dann wird das Fenster auf eine bestimmte Größe gebracht.   
 Grund dafür ist, viele Spieler haben unterschiedliche Monitor-Größen. Somit wäre beim Klick auf die Verkaufsfläche immer eine andere Koordinate die richtige. Um das zu umgehen, wir der Client auf eine bestimmte Große gesetzt. So sind die Koordinaten in dem Fenster auf jedem Bildschirm gleich und ein sauber Verkauf kann gewährleistet werden. Wenn du also diese Funktion verwendest, darfst du das Fenster (so lange er verkaufen soll) nicht Maximieren oder in eine andere Größe bringen. Wenn du die Größe ausversehen geändert hast, deaktiviere und aktiviere den Verkauf erneut.
+
+<a name="howToAutosell"></a>
+## Wie funktioniert das mit dem AutoSell?
+Beim Klick auf **AutoSell Artefacts** wird die Größe des Fensters angepasst. Um Einstellungen vorzunehmen, auf **Setup AutoSell** klicken und entsprechende Einstellungen vornehmen.  
+Wenn man 5* auswählt, werden alle Artefakte inkl. der 5* Artefakte verkauft. Man kann den Seltenheitsgrad noch eingrenzen.  
+Bei der Auswahl der Flat-Stats werden alle Items verkauft die in Ihren Main-Stat die ausgewählten Flat-Stats haben.  
+
+### Ausnahmen: 
+Waffen, Helme und Schilde und Artefakte dessen Flat-Stat Geschwindigkeit ist. Auch Artefakte mir Geschwindigkeit in den Sub-Stats werden nicht verkauft.
 
 <a name="microsoft"></a>
 ## Kann man RSL-Helper mit einem Microsoft-Online Konto nutzen?
