@@ -1,3 +1,5 @@
+[Find english Information here](https://github.com/FarbstoffRSL/RSL-Helper/issues/8)
+
 ### Das Helperfenster wird falsch angezeigt
 Das Problem liegt in der Regel an der Auflösung bzw. an der Skalierung.  
 Das Tritt dann auf denn die Skalierung nicht bei 100% steht. Jedoch steht sie ja meistens aus einem bestimmten Grund auf den entsprechenden Einstellung.  
