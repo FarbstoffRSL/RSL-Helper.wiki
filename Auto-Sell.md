@@ -18,4 +18,4 @@ Handelt es sich also beispielsweise um ein 5* seltenes Artefakt, wird es verkauf
 
 Nun gibt es noch die Flat-Stat-Filter. Diese beziehen sich nur auf Handschuhe, Brust und Schuhe.  
 
-**DIESE GUIDE WIRD NACH EINER KLÄRUNG NOCH ERGÄNZT - BIS CA. 15.4.21**
+**DIESE GUIDE WIRD NACH EINER KLÄRUNG NOCH ERGÄNZT, UM DIE RICHTIGKEIT ZU PRÜFEN - BIS CA. 15.4.21**
