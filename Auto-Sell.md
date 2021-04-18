@@ -1,16 +1,16 @@
 Oft wird gefragt wie die Funktion "AutoSell" funktioniert.
 Hier eine kleine Erklärung:
 
-Als erstes Kriterium gilt die Raritätsstufe eines Artefaktes.  
+Als erstes Kriterium, sind die Artefakt-Stufen (Sterne).  
+Hier kann man von Stufe 1-6 Wählen. 
+
+Als zweites Kriterium gilt die Raritätsstufe eines Artefaktes.  
 Hier kann man zwischen folgenden Stufen wählen:
 - Ungewöhnlich (Grau)
 - Gewöhnlich (Grün)
 - Selten (Blau)
 - Episch (Lila)
 - Legendär (Gold)
-
-Das zweite Kriterium, sind die Artefakt-Stufen (Sterne).  
-Hier kann man von Stufe 1-6 Wählen.  
 
 Wenn man nun zb. SELTEN und 6* einstellt, dann werden ALLE Items verkauft die die Raritätsstufe selten oder geringer haben.
 Wenn das Artefakt von der Rarität eingestuft wurde, wird geprüft wie viele Sterne das Artefakt hat und mit den Einstellungen verglichen.  
