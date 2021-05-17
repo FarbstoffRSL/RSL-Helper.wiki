@@ -5,4 +5,4 @@
 * [Pfad](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Pfad)
 
 # EN
-* [Path](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Paths)
+* [Paths](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Paths)
