@@ -3,6 +3,8 @@
 # DE
 * [Auto Verkauf](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Auto-Sell)
 * [Pfad](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Pfad)
-
+* [Event Tracker](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Event-Verfolgung)
+  
 # EN
 * [Path](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Path)
+* [Event Tracker](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Event-Tracker)
