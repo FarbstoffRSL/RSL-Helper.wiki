@@ -1,0 +1,1 @@
+Der Pfad der in den Einstellungen gesetzt werden kann, ist der Pfad zur Plarium-Installation. NICHT zur Raid.exe selbst. Hier also zur plariumplay.exe navigieren und diese auswählen. Der RSL Helper wird dann die Raid.exe selbst suchen da der Pfad da hin sich nach jedem Update ändern kann.
