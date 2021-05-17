@@ -18,3 +18,5 @@ Im neuen Fenster
 
 Alles mit **OK** bestätigen und den Helper starten.  
 Dann sollte das Skallierungsproblem keines mehr sein.
+
+Wenn der CB-Simulator etwas komisch aussieht, sollte man versuchen den DPI-Wert auf **System** und nicht auf **System-Erweitert** zu stellen.
