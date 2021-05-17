@@ -7,7 +7,7 @@
 * [Event Tracker](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Event-Verfolgung)
 * [Darstellungsprobleme](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Falsche-Anzeige)
 * [FAQ](https://github.com/FarbstoffRSL/RSL-Helper/wiki/FAQ-DE)
-* [Features](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Features-DE)
+* [Funktionen](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Funktionen)
   
 # EN
 * [Path](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Path)
