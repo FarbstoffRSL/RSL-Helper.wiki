@@ -1,5 +1,1 @@
 Sometimes you receive information about gethered event points and sometimes not. To know how many points you got, you can go to the event tracker tab, check the event on the left side (when selecting it, you should see the rewards on the right) and than you go back to autoclicker section and in the bottom of run infolist, you will see points and some info about the just selected/checked event.
-
-
-***
-Manchmal bekommt man Informationen zu den Punkten die man in Events bekommt und manchmal nicht. Um zu sehen wie viele Punkte man in einem Event hat, kann man im Event-Tracker-Tab das entsprechende Event auswählen indem man einen Haken vorne dran setzt (beim anklicken des Events, sollte auf der rechten Seite Informationen kommen, welche Belohnungen es im Event gibt). Wenn man nun wieder auf den Autoklicker-Tab wechselt, sieht man unten in den Lauf-Informationen den entsprechenden Event und wie viele Punkte man darin hat.
