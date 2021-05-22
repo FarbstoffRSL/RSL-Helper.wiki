@@ -14,7 +14,7 @@
 ---
 * Übersicht über die Ressource
 * Rechner ausschalten wenn Ziel erreicht ist
-* FPS Anpassung für Fast-Artifact-Upgrade (Shortcut verfügbar)
+* FPS Anpassung für Fast-Artifact-Upgrade (Shortcut verfügbar)(strg-alt-x/y or ctrl-alt-x/y)
 
 ### Clanboss Simulator
 * Simuliere CB-Kampfe mit deinen Champions. Viele Werte werden von deinen Champions übernommen. Übermäßige Konfiguration fällt weg.
