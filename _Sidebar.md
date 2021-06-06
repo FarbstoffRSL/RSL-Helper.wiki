@@ -14,3 +14,4 @@
 # EN
 * [Path](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Path)
 * [Event Tracker](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Event-Tracker)
+* [Installationdescription](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Installationdescription)
