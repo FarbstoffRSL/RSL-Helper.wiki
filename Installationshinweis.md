@@ -1,5 +1,4 @@
 Um den Helper zu installieren, muss dieser zuerst auf Heruntergeladen werden.  
-Die entsprechende **EXE** aus dem **ZIP-Archiv** entpacken und ausführen.
 
 _**Für das Ausführen der EXE werden Adminrechte benötigt.**_
 
@@ -13,4 +12,4 @@ Dazu entweder das Programm im Taskmanager beenden oder unten aus der Taskleiste 
 
 ![rsl-helper-folder-rights](https://raw.githubusercontent.com/Dwza/Farbstoff-RSL-Helper/assets/RSLHelperClosePalrriumPlay.png) 
 
-*Dies soll in Zukunft nicht mehr nötig sein, doch bislang ist es notwendig damit die Software fehlerfrei funktioniert.*
+Aktuell gibt es für den RSL-Helper auch einen Update-Client. Diese Anleitung bezieht sich also nur auf ältere Versionen 1.7>
