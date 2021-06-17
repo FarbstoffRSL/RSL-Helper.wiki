@@ -1,7 +1,6 @@
 **RSL-Helper Wiki**
 
 # DE
-* [Auto Verkauf](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Auto-Sell)
 * [Event Tracker](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Event-Verfolgung)
 * [FAQ](https://github.com/FarbstoffRSL/RSL-Helper/wiki/FAQ-DE)
 * [Funktionen](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Funktionen)
