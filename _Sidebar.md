@@ -5,11 +5,11 @@
 * [Event Tracker](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Event-Verfolgung)
 * [FAQ](https://github.com/FarbstoffRSL/RSL-Helper/wiki/FAQ-DE)
 * [Funktionen](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Funktionen)
-* [Installationshinweis](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Installationshinweis)
-* [Systemvoraussetzungen](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Systemvoraussetzungen)
 * **Fehlerbehebung**
   * [Pfad](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Pfad) 
   * [Darstellungsprobleme](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Falsche-Anzeige)
+* [Installationshinweis](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Installationshinweis)
+* [Systemvoraussetzungen](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Systemvoraussetzungen)  
 
   
 # EN
