@@ -1,11 +1,12 @@
 **RSL-Helper Wiki**
 
 # DE
-* [Installationshinweis](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Installationshinweis)
 * [Auto Verkauf](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Auto-Sell)
 * [Event Tracker](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Event-Verfolgung)
-* [Funktionen](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Funktionen)
 * [FAQ](https://github.com/FarbstoffRSL/RSL-Helper/wiki/FAQ-DE)
+* [Funktionen](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Funktionen)
+* [Installationshinweis](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Installationshinweis)
+* [Systemvoraussetzungen](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Systemvoraussetzungen)
 * **Fehlerbehebung**
   * [Pfad](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Pfad) 
   * [Darstellungsprobleme](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Falsche-Anzeige)
