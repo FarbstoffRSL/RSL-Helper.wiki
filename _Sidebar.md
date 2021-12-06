@@ -16,5 +16,4 @@
 * [Installationdescription](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Installationdescription)
 * [Path](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Path)
 * [Event Tracker](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Event-Tracker)
-* **Patches**
-  * [2.7.1.1](https://github.com/FarbstoffRSL/RSL-Helper/wiki/v-2.7-EN)
+
