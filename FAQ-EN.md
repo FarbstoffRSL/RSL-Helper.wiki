@@ -1,0 +1,69 @@
+- [Installation des RSL Helpers](#installation_helper)
+- [Wie installiere ich nun die neueste Version des Helpers?](#neue_version)
+- [Ich bekomme eine Socket Fehlermeldung, was soll ich machen?](#socket_fehler)
+- [Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?](#code5_fehler)
+- [Mein Virenscanner meldet einen Virus oder Trojaner im Helper! Was ist mit meiner Sicherheit?](#sicherheit)
+- [Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.](#herunterladen)
+- [Ich bekomme immer eine "Not logged in" oder "Nicht eingeloggt" Fehlermeldung, wenn ich den Updater starten will](#nicht_eingeloggt)
+- [Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?](#keine_helden)
+- [Wie starte ich den RSL Helper permanent als Admin?](#run_as_admin)
+
+
+***
+
+<a name="installation_helper"></a>
+## Installation des RSL Helpers
+
+Um Konfussionen zu vermeiden, deinstalliert bitte alle alten Versionen. Dazu gehört auch, dass Ihr einen evtl. vorhandenen Shortcut, Link oder Icon auf Eurem Desktop oder unter dem Startmenü von Windows löscht. Dieser ist von einer alten Version und zeigt damit auf eine veraltete Helper-Version oder sogar auf ein nicht mehr existentes Verzeichnis.
+
+Nun erstellt Ihr ein Verzeichnis für Euren neuen Helper. Dieser Dateipfad ist Euch freigestellt, wir empfehlen allerdings ein Verzeichnis unter Dokumente.
+(z.B. Dokumente\RSLHelper)
+
+Keine gute Idee ist es, den Helper auf ein Cloudlaufwerk zu installieren (OneDrive, GoogleDrive, etc.) Da hier durch die Synchronisation Zugriffsfehler auftreten können.
+
+! Merkt Euch dieses Verzeichnis oder schreibt es auf !
+
+<a name="neue_version"></a>
+## Wie installiere ich nun die neueste Version des Helpers?
+
+Ihr braucht nur noch die RSLHelper.exe. Es gibt kein Initial-Setup und auch keinen Updater mehr. Die neueste Version findet Ihr immer aktuell im Farbstoff Discord-Channel #news-bugs-links-helper. 
+
+Diese ladet ihr herunter. Bei den meisten wird er wahrscheinlich im Download Verzeichnis abgelegt.
+
+Ihr kopiert nun die RSLHelper.exe in das von Euch neu erstellte Verzeichnis. Dann startet Ihr direkt aus diesem Verzeichnis den Helper als Admin und der wird nun alle Dateien herunterladen, die für den RSLHelper notwendig sind. Er wird auch updaten, sich selbstständig schließen und neu starten.
+
+Wenn der Helper einwandfrei arbeitet, könnt Ihr Euch natürlich einen neuen Shortcut anlegen. Das Verzeichnis habt Ihr Euch ja gemerkt!
+
+<a name="socket_fehler"></a>
+## Ich bekomme eine Socket Fehlermeldung, was soll ich machen?
+
+Diese Fehlermeldung besagt, dass Ihr ein Problem mit der Verbindung zum Update Server habt und diesen dadurch schwerer oder, in Einzelfällen, gar nicht erreichen könnt. Versucht als erstes eine andere Internetverbindung aufzubauen (z.B. Handy-Tunnel oder VPN). Auch könnt Ihr in Euren Firewalleinstellungen überprüfen, ob sich der Helper überhaupt verbinden darf. Wenn das immer noch nicht funktioniert, dann solltet Ihr auch einmal in Eurem Router evtl. Firewall-Freigaben überprüfen.
+
+<a name="code5_fehler"></a>
+## Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?
+
+Bei dieser Fehlermeldung fehlt Euch im Normalfall das Visual C++ Redist Packet, welches Ihr von Microsoft kostenlos downloaden könnt. Nach der Installation dieses Packetes und anschließendem Neustart des PCs sollte der Fehler verschwunden sein. Auch, wenn das Packet schon auf Eurem Rechner installiert ist, half bisher immer eine Neuinstallation von VC++.
+
+Das C++ Runtime Packet bekommt Ihr hier: https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170
+
+<a name="sicherheit"></a>
+## Mein Virenscanner meldet einen Virus oder Trojaner im Helper! Was ist mit meiner Sicherheit?
+
+Da der Helper als .exe heruntergeladen wird, springen Virenscanner gern darauf an und melden vermeintliche Viren oder Trojaner. Der Helper ist natürlich nicht von Microsoft verifiziert, das würde Unsummen kosten. Hier müsst Ihr Eurem Virusprogramm beibringen, dieses Programm bzw. die Programme trotzdem zuzulassen. Farbstoff hat nie und wird nie einen Trojaner oder Virus einbauen.
+
+Letzter Virentest hier: https://www.virustotal.com/gui/file/085432e99869f060185cba8e91c742eb74b3cb897cccdb314346899cdb812017?nocache=1
+
+<a name="herunterladen"></a>
+## Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.
+
+Hier gibt es, je nach Browser, immer die Möglichkeit, den Download trotzdem zuzulassen. Es ist eine ähnliche Warnung, wie bei den vermeintlichen Viruswarnungen. Da müsst Ihr bei Google nachsuchen, wie es bei Eurem Browser funktioniert.
+
+<a name="nicht_eingeloggt"></a>
+## Ich bekomme immer eine "Not logged in" oder "Nicht eingeloggt" Fehlermeldung, wenn ich den Updater starten will
+
+Dann benutzt Du noch eine alte Version und hast Dich nicht an diese Anleitung gehalten. Bitte scrolle nach oben und befolge die Anweisungen. ;)
+
+<a name="keine_helden"></a>
+- Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?
+
+Einmal einen Lauf im Raid (Kampagne oder Dungeon, ganz wie Ihr wollt) mit Raid starten. Der Helper holt sich dann die Daten und zeigt diese nach erfolgtem Lauf an.
