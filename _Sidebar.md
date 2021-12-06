@@ -1,8 +1,8 @@
 **RSL-Helper Wiki**
 
 # DE
-* [Event Tracker](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Event-Verfolgung)
 * [FAQ](https://github.com/FarbstoffRSL/RSL-Helper/wiki/FAQ-DE)
+* [Event Tracker](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Event-Verfolgung)
 * [Funktionen](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Funktionen)
 * **Fehlerbehebung**
   * [Pfad](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Pfad) 
@@ -12,6 +12,7 @@
 
   
 # EN
+* [FAQ](https://github.com/FarbstoffRSL/RSL-Helper/wiki/FAQ-EN)
 * [Auto Sell Hint](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Auto-Sell-Hint)
 * [Installationdescription](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Installationdescription)
 * [Path](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Path)
