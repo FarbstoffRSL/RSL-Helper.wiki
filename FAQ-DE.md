@@ -6,7 +6,6 @@
 - [Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.](#herunterladen)
 - [Ich bekomme immer eine "Not logged in" oder "Nicht eingeloggt" Fehlermeldung, wenn ich den Updater starten will](#nicht_eingeloggt)
 - [Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?](#keine_helden)
-- [Wie starte ich den RSL Helper permanent als Admin?](#run_as_admin)
 
 
 ***
