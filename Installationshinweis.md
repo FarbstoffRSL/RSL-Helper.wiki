@@ -1,15 +1,20 @@
-Um den Helper zu installieren, muss dieser zuerst auf Heruntergeladen werden.  
+# Installation des RSL Helpers
 
-_**Für das Ausführen der EXE werden Adminrechte benötigt.**_
+Um Konfusionen zu vermeiden, **deinstalliert bitte alle alten Versionen**. Dazu gehört auch, dass Ihr einen evtl. vorhandenen Shortcut, Link oder Icon auf Eurem Desktop oder unter dem Startmenü von Windows löscht. Dieser ist von einer alten Version und zeigt damit auf eine veraltete Helper-Version oder sogar auf ein nicht mehr existentes Verzeichnis.
 
-Sollte bereits eine Version des Helpers installiert sein,  
-muss diese erst mittels der **uninstall.exe** deinstalliert werden. 
+Nun erstellt Ihr ein Verzeichnis für Euren neuen Helper. Dieser Dateipfad ist Euch freigestellt, wir empfehlen allerdings ein Verzeichnis unter Dokumente.
+(z.B. Dokumente\RSLHelper)
 
-In neueren Versionen kann dies auch über Systemsteuerung => Programme & Features deinstalliert werden.  
+**Keine gute Idee ist es**, den Helper auf ein Cloudlaufwerk zu installieren (OneDrive, GoogleDrive, etc.) Da hier durch die Synchronisation Zugriffsfehler auftreten können.
 
-**Es empfiehlt sich den Plarium-Client vor allen Aktionen zu schließen.**  
-Dazu entweder das Programm im Taskmanager beenden oder unten aus der Taskleiste (Plarium Symbol) mit der rechten Maustaste anklicken und beenden.   
+**! Merkt Euch dieses Verzeichnis oder schreibt es auf !**
 
-![rsl-helper-folder-rights](https://raw.githubusercontent.com/Dwza/Farbstoff-RSL-Helper/assets/RSLHelperClosePalrriumPlay.png) 
+# - Wie installiere ich nun die neueste Version des Helpers?
 
-Aktuell gibt es für den RSL-Helper auch einen Update-Client. Diese Anleitung bezieht sich also nur auf ältere Versionen 1.7>
+Ihr braucht nur noch die RSLHelper.exe. Es gibt kein Initial-Setup und auch keinen Updater mehr. Die neueste Version findet Ihr immer aktuell im Farbstoff Discord-Channel #news-bugs-links-helper. 
+
+Diese ladet ihr herunter. Bei den meisten wird er wahrscheinlich im Download Verzeichnis abgelegt.
+
+Ihr kopiert nun die RSLHelper.exe in das von Euch neu erstellte Verzeichnis. Dann startet Ihr direkt aus diesem Verzeichnis den Helper als Admin und der wird nun alle Dateien herunterladen, die für den RSLHelper notwendig sind. Er wird auch updaten, sich selbstständig schließen und neu starten.
+
+Wenn der Helper einwandfrei arbeitet, könnt Ihr Euch natürlich einen neuen Shortcut anlegen. Das Verzeichnis habt Ihr Euch ja gemerkt!
