@@ -63,6 +63,6 @@ Hier gibt es, je nach Browser, immer die Möglichkeit, den Download trotzdem zuz
 Dann benutzt Du noch eine alte Version und hast Dich nicht an diese Anleitung gehalten. Bitte scrolle nach oben und befolge die Anweisungen. ;)
 
 <a name="keine_helden"></a>
-- Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?
+## Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?
 
 Einmal einen Lauf im Raid (Kampagne oder Dungeon, ganz wie Ihr wollt) mit Raid starten. Der Helper holt sich dann die Daten und zeigt diese nach erfolgtem Lauf an.
