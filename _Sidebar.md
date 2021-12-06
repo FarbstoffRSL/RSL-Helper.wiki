@@ -9,8 +9,6 @@
   * [Darstellungsprobleme](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Falsche-Anzeige)
 * [Installationshinweis](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Installationshinweis)
 * [Systemvoraussetzungen](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Systemvoraussetzungen) 
-* **Patches**
-  * [2.7.1.1](https://github.com/FarbstoffRSL/RSL-Helper/wiki/v-2.7-DE)
 
   
 # EN
