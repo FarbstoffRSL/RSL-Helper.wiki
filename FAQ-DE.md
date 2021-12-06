@@ -1,94 +1,69 @@
-- [Warum werden mir keine Daten im Helper angezeigt?](#keine_daten)
-- [Muss der Helper in der Firewall freigegeben werden?](#firewall_freigabe)
-- [Warum habe ich Raid.exe sehr oft in meiner Firewall?](#firewall_multi)
-- [Warum springt das Raid-Fenster in den Vordergrund wenn AutoSell aktiviert ist?](#autosell_springt)
-- [Warum funktioniert AutoSell bei mir nicht?](#autosell)
-- [Wie funktioniert das mit dem AutoSell](#howToAutosell)
-- [Kann man RSL-Helper mit einem Microsoft-Online Konto nutzen?](#microsoft)
-    - [Windows 10 Home Admin-Konto aktivieren](#microsoft_admin)
-    - [Windows 10: Admin-Konto verwenden ](#microsoft_admin_use)
-- [Das Helperfenster wird falsch angezeigt](#dpi)
+- [Installation des RSL Helpers](#installation_helper)
+- [Wie installiere ich nun die neueste Version des Helpers?](#neue_version)
+- [Ich bekomme eine Socket Fehlermeldung, was soll ich machen?](#socket_fehler)
+- [Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?](#code5_fehler)
+- [Mein Virenscanner meldet einen Virus oder Trojaner im Helper! Was ist mit meiner Sicherheit?](#sicherheit)
+- [Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.](#herunterladen)
+- [Ich bekomme immer eine "Not logged in" oder "Nicht eingeloggt" Fehlermeldung, wenn ich den Updater starten will](#nicht_eingeloggt)
+- [Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?](#keine_helden)
 - [Wie starte ich den RSL Helper permanent als Admin?](#run_as_admin)
 
 
 ***
 
-<a name="keine_daten"></a>
-## Warum werden mir keine Daten im Helper angezeigt?
-Dies kann verschiedene Gründe haben.  
-[mehr Infos folgen]
+<a name="installation_helper"></a>
+## Installation des RSL Helpers
 
-<a name="firewall_freigabe"></a>
-## Muss der Helper in der Firewall freigegeben werden?
-Nein, der Helper greift aktuell nur auf die Raid.exe zu und greift den Traffic ab. Er baut keine Verbindung zum Internet auf. Somit ist eine Freigabe in der Firewall nicht notwendig.
+Um Konfussionen zu vermeiden, deinstalliert bitte alle alten Versionen. Dazu gehört auch, dass Ihr einen evtl. vorhandenen Shortcut, Link oder Icon auf Eurem Desktop oder unter dem Startmenü von Windows löscht. Dieser ist von einer alten Version und zeigt damit auf eine veraltete Helper-Version oder sogar auf ein nicht mehr existentes Verzeichnis.
 
-<a name="firewall_multi"></a>
-## Warum habe ich Raid.exe sehr oft in meiner Firewall?
-Das liegt an der den Updates die von Plarium kommen. Immer wenn ein neues Update von Plarium erscheint, wird ein neuer Ordner erstellt (220, 221, 222, 223... usw) in den dann die neue Raid.exe kommt. Dann wird dieser Ordner in der Firewall freigegeben. Typischerweise passiert das wenn Ihr den Client startet und er das erste mal versucht auf das Internet zuzugreifen. Dann bekommt man diese typische Meldung ob man das zulassen möchte. Hier wird der alte Eintrag nicht entfernt. Aber wenn Ihr wollt könnt Ihr diese Einträge aus der Firewall löschen da diese nicht weiter benötigt werden.
+Nun erstellt Ihr ein Verzeichnis für Euren neuen Helper. Dieser Dateipfad ist Euch freigestellt, wir empfehlen allerdings ein Verzeichnis unter Dokumente.
+(z.B. Dokumente\RSLHelper)
 
-<a name="autosell_springt"></a>
-## Warum springt das Raid-Fenster in den Vordergrund wenn AutoSell aktiviert ist?
-Normal hat der Raid Client eingebaute Tastenkürzel mit denen viele Sachen gemacht werden können wir zb. in den Fenstern hin und her springen, Auto an und aus schalten, Skills der Champs auswählen die genutzt werden sollen usw. Leider gibt es für die Artikel Verkaufen Funktion kein solchen Shortcut. Somit muss hier der Mausklick simuliert werden. Aus diesem Grund öffnet sich das Fenster, die Maus springt an entsprechende Stelle im Fenster und führt die benötigten Clicks aus. Deshalb wird, wenn man Verkaufen an hat, die Maus benötigt und darum springt das Fenster in den Fordergrund.
+Keine gute Idee ist es, den Helper auf ein Cloudlaufwerk zu installieren (OneDrive, GoogleDrive, etc.) Da hier durch die Synchronisation Zugriffsfehler auftreten können.
 
-<a name="autosell"></a>
-## Warum funktioniert AutoSell bei mir nicht?
-Wenn man die Funktion **AutoSell** verwenden möchte und sie anklickt, dann wird das Fenster auf eine bestimmte Größe gebracht.   
-Grund dafür ist, viele Spieler haben unterschiedliche Monitor-Größen. Somit wäre beim Klick auf die Verkaufsfläche immer eine andere Koordinate die richtige. Um das zu umgehen, wir der Client auf eine bestimmte Große gesetzt. So sind die Koordinaten in dem Fenster auf jedem Bildschirm gleich und ein sauber Verkauf kann gewährleistet werden. Wenn du also diese Funktion verwendest, darfst du das Fenster (so lange er verkaufen soll) nicht Maximieren oder in eine andere Größe bringen. Wenn du die Größe ausversehen geändert hast, deaktiviere und aktiviere den Verkauf erneut.
+! Merkt Euch dieses Verzeichnis oder schreibt es auf !
 
-<a name="howToAutosell"></a>
-## Wie funktioniert das mit dem AutoSell?
-Beim Klick auf **AutoSell Artefacts** wird die Größe des Fensters angepasst. Um Einstellungen vorzunehmen, auf **Setup AutoSell** klicken und entsprechende Einstellungen vornehmen.  
-Wenn man 5* auswählt, werden alle Artefakte inkl. der 5* Artefakte verkauft. Man kann den Seltenheitsgrad noch eingrenzen.  
-Bei der Auswahl der Flat-Stats werden alle Items verkauft die in Ihren Main-Stat die ausgewählten Flat-Stats haben.  
+<a name="neue_version"></a>
+## Wie installiere ich nun die neueste Version des Helpers?
 
-### Ausnahmen: 
-Waffen, Helme und Schilde und Artefakte dessen Flat-Stat Geschwindigkeit ist. Auch Artefakte mir Geschwindigkeit in den Sub-Stats werden nicht verkauft.
+Ihr braucht nur noch die RSLHelper.exe. Es gibt kein Initial-Setup und auch keinen Updater mehr. Die neueste Version findet Ihr immer aktuell im Farbstoff Discord-Channel #news-bugs-links-helper. 
 
-<a name="microsoft"></a>
-## Kann man RSL-Helper mit einem Microsoft-Online Konto nutzen?
-Ja, Ihr Müsst in die "Computerverwaltung" gehen, dann in die "Lokalen Benutzer und Gruppen". 
-Dort sollte im Ordner "Benutzer" euer Account stehen, den Ihr aktuell nutzt. 
+Diese ladet ihr herunter. Bei den meisten wird er wahrscheinlich im Download Verzeichnis abgelegt.
 
-Dieser muss im Ordner "Gruppen" in der Gruppe "Administratoren" hinzugefügt werden, damit Ihr die Rechte bekommt. 
-Danach einmal den Rechner neustarten und erneut versuchen. 
+Ihr kopiert nun die RSLHelper.exe in das von Euch neu erstellte Verzeichnis. Dann startet Ihr direkt aus diesem Verzeichnis den Helper als Admin und der wird nun alle Dateien herunterladen, die für den RSLHelper notwendig sind. Er wird auch updaten, sich selbstständig schließen und neu starten.
 
-**Solltet Ihr aus fehlenden Rechten euren Account nicht hinzufügen können führt vorher dieses aus um euch eine lokales Adminkonto einzurichten** 
-<a name="microsoft_admin"></a> 
-### Windows 10 Home Admin-Konto aktivieren
-Unter Windows 10 Home existiert der Eintrag in der Computerverwaltung nicht. Hier müssen Sie den Umweg über die Kommandozeile gehen. Der Umweg funktioniert natürlich auch unter Windows 10 Pro. Zur Aktivierung des Administrator-Kontos rufen Sie nach dem Drücken der "Windows"-Taste+X die Eingabeaufforderung (Administrator) bzw Powershell (Administrator) in aktuelleren Windows-10-Versionen auf. Dort geben Sie nun folgenden Befehl ein:
+Wenn der Helper einwandfrei arbeitet, könnt Ihr Euch natürlich einen neuen Shortcut anlegen. Das Verzeichnis habt Ihr Euch ja gemerkt!
 
-```net user administrator /active:yes```
+<a name="socket_fehler"></a>
+## Ich bekomme eine Socket Fehlermeldung, was soll ich machen?
 
-Über
+Diese Fehlermeldung besagt, dass Ihr ein Problem mit der Verbindung zum Update Server habt und diesen dadurch schwerer oder, in Einzelfällen, gar nicht erreichen könnt. Versucht als erstes eine andere Internetverbindung aufzubauen (z.B. Handy-Tunnel oder VPN). Auch könnt Ihr in Euren Firewalleinstellungen überprüfen, ob sich der Helper überhaupt verbinden darf. Wenn das immer noch nicht funktioniert, dann solltet Ihr auch einmal in Eurem Router evtl. Firewall-Freigaben überprüfen.
 
-```net user administrator [passwort]```
+<a name="code5_fehler"></a>
+## Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?
 
-können Sie das Admin-Konto auch mit einem Passwort schützen. Ersetzen Sie dabei ```[passwort]``` einfach durch das gewünschte Passwort.
+Bei dieser Fehlermeldung fehlt Euch im Normalfall das Visual C++ Redist Packet, welches Ihr von Microsoft kostenlos downloaden könnt. Nach der Installation dieses Packetes und anschließendem Neustart des PCs sollte der Fehler verschwunden sein. Auch, wenn das Packet schon auf Eurem Rechner installiert ist, half bisher immer eine Neuinstallation von VC++.
 
-<a name="microsoft_admin_use"></a>
-### Windows 10: Admin-Konto verwenden  
-Sobald Sie das Administrator-Konto aktiviert haben, können Sie sich über das neue Konto mit dem Benutzernamen **Administrator** als solcher auf dem Windows-10-Rechner anmelden. Sollten Sie das Admin-Konto mit einem Kennwort geschützt haben, dann müssen Sie dabei das festgelegte Kennwort bei der Anmeldung eingeben.  
+Das C++ Runtime Packet bekommt Ihr hier: https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170
 
-Wenn Sie das Administrator-Konto nicht mehr benötigen, dann können Sie es in der Eingabeaufforderung (Administrator) nach Eingabe des folgenden Befehls wieder deaktivieren:
+<a name="sicherheit"></a>
+## Mein Virenscanner meldet einen Virus oder Trojaner im Helper! Was ist mit meiner Sicherheit?
 
-```net user administrator /active:no```
+Da der Helper als .exe heruntergeladen wird, springen Virenscanner gern darauf an und melden vermeintliche Viren oder Trojaner. Der Helper ist natürlich nicht von Microsoft verifiziert, das würde Unsummen kosten. Hier müsst Ihr Eurem Virusprogramm beibringen, dieses Programm bzw. die Programme trotzdem zuzulassen. Farbstoff hat nie und wird nie einen Trojaner oder Virus einbauen.
 
-<a name="dpi"></a>
-## Das Helperfenster wird falsch angezeigt
-Das Problem liegt in der Regel an der Auflösung bzw. an der Skalierung. Das Tritt dann auf denn die Skalierung nicht bei 100% steht. Jedoch steht sie ja meistens aus einem bestimmten Grund auf den entsprechenden Einstellung. um das Problem jetzt zu beheben, geht man wie folgt vor.  
-Rechte Maustaste auf die RSL_Helper.exe, dann auf den Tab **Kompatibilität**. Dort klick man dann auf **Hohe DPI-Einstellungen ändern**  
-![dpi_one](https://raw.githubusercontent.com/Dwza/Farbstoff-RSL-Helper/assets/EigenschaftenSetupRSLHelperDpi.png)  
-worauf sich ein weiteres Fenster öffnet. In diesem dann unten einen Haken bei **Hohe DPI-Skalierung überschrieben** setzen und in der Dropdownliste wählt man dann System (erweitert).  
-![dpi_two](https://raw.githubusercontent.com/Dwza/Farbstoff-RSL-Helper/assets/EigenschaftenSetupRSLHelperDpi2.png)  
-Dann alles mit OK bestätigen und den Helper starten. Dann sollte das Skallierungsproblem keines mehr sein.
-<a name="run_as_admin"></a>
-## Wie starte ich den RSL Helper permanent als Admin?
+Letzter Virentest hier: https://www.virustotal.com/gui/file/085432e99869f060185cba8e91c742eb74b3cb897cccdb314346899cdb812017?nocache=1
 
-Mit der rechten Maustaste auf die RSL_Helper.exe klicken und auf den Tab **Kompatibilität** wechseln.  
-Dort dann auf **Programm als Administrator ausführen** klicken  
+<a name="herunterladen"></a>
+## Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.
 
-![as_admin](https://raw.githubusercontent.com/Dwza/Farbstoff-RSL-Helper/assets/RSLHelperAsAdmin.png)  
+Hier gibt es, je nach Browser, immer die Möglichkeit, den Download trotzdem zuzulassen. Es ist eine ähnliche Warnung, wie bei den vermeintlichen Viruswarnungen. Da müsst Ihr bei Google nachsuchen, wie es bei Eurem Browser funktioniert.
 
-mit **OK** bestätigen.  
-Von nun an sollte das Programm immer als Admin gestartet werden.
+<a name="nicht_eingeloggt"></a>
+## Ich bekomme immer eine "Not logged in" oder "Nicht eingeloggt" Fehlermeldung, wenn ich den Updater starten will
 
+Dann benutzt Du noch eine alte Version und hast Dich nicht an diese Anleitung gehalten. Bitte scrolle nach oben und befolge die Anweisungen. ;)
+
+<a name="keine_helden"></a>
+- Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?
+
+Einmal einen Lauf im Raid (Kampagne oder Dungeon, ganz wie Ihr wollt) mit Raid starten. Der Helper holt sich dann die Daten und zeigt diese nach erfolgtem Lauf an.
