@@ -18,7 +18,7 @@ Um Konfussionen zu vermeiden, deinstalliert bitte alle alten Versionen. Dazu geh
 Nun erstellt Ihr ein Verzeichnis für Euren neuen Helper. Dieser Dateipfad ist Euch freigestellt, wir empfehlen allerdings ein Verzeichnis unter Dokumente.
 (z.B. Dokumente\RSLHelper)
 
-Keine gute Idee ist es, den Helper auf ein Cloudlaufwerk zu installieren (OneDrive, GoogleDrive, etc.) Da hier durch die Synchronisation Zugriffsfehler auftreten können. Legt das Verzeichnis auch nicht auf dem Desktop an.
+Keine gute Idee ist es, den Helper auf ein Cloudlaufwerk zu installieren (OneDrive, GoogleDrive, etc.) Da hier durch die Synchronisation Zugriffsfehler auftreten können. Legt das Verzeichnis auch nicht auf dem Desktop an. Und im Programme Verzeichnis solltet Ihr den Helper auch nicht ablegen.
 
 ! Merkt Euch dieses Verzeichnis oder schreibt es auf !
 
