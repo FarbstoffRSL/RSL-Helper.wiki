@@ -16,7 +16,7 @@ To avoid confusions, please deinstall all older versions of the RSLHelper. This 
 
 Now you have to create a new directory for the RSLHelper. You can create it, therever you like. We recommend a directory under your documents (f.e. documents\RSLHelper)
 
-It's not a good idea, to put the RSLHelper on a cloud (OneDrive, GoogleDrive, etc.) Cause of the synchronisation there are possibilitys that you get a access failure.
+It's not a good idea, to put the RSLHelper on a cloud (OneDrive, GoogleDrive, etc.) Cause of the synchronisation there are possibilitys that you get a access failure. And to avoid other conflicts, you should not set the dir in »program files«.
 
 ! Keep the path in mind or note it !
 
