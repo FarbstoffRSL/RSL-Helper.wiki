@@ -52,6 +52,8 @@ Da der Helper als .exe heruntergeladen wird, springen Virenscanner gern darauf a
 
 Letzter Virentest hier: https://www.virustotal.com/gui/file/085432e99869f060185cba8e91c742eb74b3cb897cccdb314346899cdb812017?nocache=1
 
+Stellt in den Einstellungen Eures Virenscanners eine Ausnahme für rslhelper.exe und updatecopy.exe ein.
+
 <a name="herunterladen"></a>
 ## Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.
 
