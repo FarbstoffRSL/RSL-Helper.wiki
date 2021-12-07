@@ -34,7 +34,7 @@ If the helper starting and working without problems, you are free to create a sh
 <a name="socket_fehler"></a>
 ## I get a socket message as I am updating. What should I do?
 
-This error means, your internet connection is not able to connect to the update server. Just try and use a other internet connection (mobile tunnel or vpn). You also can check your firewall settings. If that won't work, you should check the firewall settings in your router.
+This error means, your internet connection is not able to connect to the update server. First off all look into your firewall settings if port 8989 is free. That could also be in your firewall settings of your router. Otherwise you can use a other internet connection (mobile tunnel or vpn).
 
 <a name="code5_fehler"></a>
 ## I get a code 5 error, when I start the helper. What now?
