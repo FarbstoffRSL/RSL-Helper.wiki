@@ -36,7 +36,7 @@ Wenn der Helper einwandfrei arbeitet, könnt Ihr Euch natürlich einen neuen Sho
 <a name="socket_fehler"></a>
 ## Ich bekomme eine Socket Fehlermeldung, was soll ich machen?
 
-Diese Fehlermeldung besagt, dass Ihr ein Problem mit der Verbindung zum Update Server habt und diesen dadurch schwerer oder, in Einzelfällen, gar nicht erreichen könnt. Versucht als erstes eine andere Internetverbindung aufzubauen (z.B. Handy-Tunnel oder VPN). Auch könnt Ihr in Euren Firewalleinstellungen überprüfen, ob sich der Helper überhaupt verbinden darf. Wenn das immer noch nicht funktioniert, dann solltet Ihr auch einmal in Eurem Router evtl. Firewall-Freigaben überprüfen.
+Diese Fehlermeldung besagt, dass Ihr ein Problem mit der Verbindung zum Update Server habt und diesen dadurch schwerer oder, in Einzelfällen, gar nicht erreichen könnt. Überprüft bitte, ob in Euren Firewalleinstellungen der Port 8989 freigeschaltet ist. Das kann auch in den Einstellungen Eures Routers so sein. Alternativ dazu könnt Ihr eine andere Internetverbindung aufbauen (z.B. Handy-Tunnel oder VPN) und es dann noch einmal versuchen.
 
 <a name="code5_fehler"></a>
 ## Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?
