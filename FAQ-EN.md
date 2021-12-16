@@ -1,4 +1,4 @@
-- [Using the RSLHelper](#installation_helper)
+- [Notes](#notes)
 - [How do I install the newest version of the RSLHelper?](#neue_version)
 - [I get a socket message as I am updating. What should I do?](#socket_fehler)
 - [I get a code 5 error, when I start the helper. What now?](#code5_fehler)
@@ -9,8 +9,8 @@
 
 ***
 
-<a name="installation_helper"></a>
-## Using the RSLHelper
+<a name="notes"></a>
+## Notes
 
 At first: There is no installation routine anymore. Just the RSLHelper itself.
 
@@ -23,7 +23,7 @@ It's not a good idea, to put the RSLHelper on a cloud (OneDrive, GoogleDrive, et
 ! Keep the path in mind or note it !
 
 <a name="neue_version"></a>
-## How do I install the newest version of the RSLHelper?
+## How do I use the newest version of the RSLHelper?
 
 As the routine has changed, there is no initial setup for the helper anymore and also no updater. The latest version of the RSLHelper you can get at Farbstoff discord server in the channel #news-bugs-links-helper.
 
