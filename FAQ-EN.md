@@ -1,4 +1,4 @@
-- [Installation of the RSLHelper](#installation_helper)
+- [Using the RSLHelper](#installation_helper)
 - [How do I install the newest version of the RSLHelper?](#neue_version)
 - [I get a socket message as I am updating. What should I do?](#socket_fehler)
 - [I get a code 5 error, when I start the helper. What now?](#code5_fehler)
@@ -10,7 +10,9 @@
 ***
 
 <a name="installation_helper"></a>
-## Installation of the RSLHelper
+## Using the RSLHelper
+
+At first: There is no installation routine anymore. Just the RSLHelper itself.
 
 To avoid confusions, please deinstall all older versions of the RSLHelper. This includes shortcuts, links or icons on your desktop or the windows start menu. If there is a shortcut, it could lead to an older version or even a non existent directory.
 
