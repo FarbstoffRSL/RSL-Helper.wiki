@@ -1,5 +1,5 @@
-- [Installation des RSL Helpers](#installation_helper)
-- [Wie installiere ich nun die neueste Version des Helpers?](#neue_version)
+- [Wichtiges!](#wichtig)
+- [Wie starte ich nun die neueste Version des Helpers?](#neue_version)
 - [Ich bekomme eine Socket Fehlermeldung, was soll ich machen?](#socket_fehler)
 - [Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?](#code5_fehler)
 - [Mein Virenscanner meldet einen Virus oder Trojaner im Helper! Was ist mit meiner Sicherheit?](#sicherheit)
@@ -10,20 +10,22 @@
 
 ***
 
-<a name="installation_helper"></a>
-## Installation des RSL Helpers
+<a name="wichtig"></a>
+## Wichtig!
 
-Um Konfussionen zu vermeiden, deinstalliert bitte alle alten Versionen. Dazu gehört auch, dass Ihr einen evtl. vorhandenen Shortcut, Link oder Icon auf Eurem Desktop oder unter dem Startmenü von Windows löscht. Dieser ist von einer alten Version und zeigt damit auf eine veraltete Helper-Version oder sogar auf ein nicht mehr existentes Verzeichnis.
+Es gibt keinen Installationsprozess mehr. Die rslhelper.exe ist der RSLHelper and lädt einmalig (oder nach einem Update) die Daten herunter, die er benötigt.
+
+Um Konfusionen zu vermeiden, deinstalliert bitte alle alten Versionen. Dazu gehört auch, dass Ihr einen evtl. vorhandenen Shortcut, Link oder Icon auf Eurem Desktop oder unter dem Startmenü von Windows löscht. Dieser ist von einer alten Version und zeigt damit auf eine veraltete Helper-Version oder sogar auf ein nicht mehr existentes Verzeichnis.
 
 Nun erstellt Ihr ein Verzeichnis für Euren neuen Helper. Dieser Dateipfad ist Euch freigestellt, wir empfehlen allerdings ein Verzeichnis unter Dokumente.
-(z.B. Dokumente\RSLHelper)
+(z.B. Dokumente\RSL_Helper)
 
 Keine gute Idee ist es, den Helper auf ein Cloudlaufwerk zu installieren (OneDrive, GoogleDrive, etc.) Da hier durch die Synchronisation Zugriffsfehler auftreten können. Legt das Verzeichnis auch nicht auf dem Desktop an. Und im Programme Verzeichnis solltet Ihr den Helper auch nicht ablegen.
 
 ! Merkt Euch dieses Verzeichnis oder schreibt es auf !
 
 <a name="neue_version"></a>
-## Wie installiere ich nun die neueste Version des Helpers?
+## Wie starte ich nun die neueste Version des Helpers?
 
 Ihr braucht nur noch die RSLHelper.exe. Es gibt kein Initial-Setup und auch keinen Updater mehr. Die neueste Version findet Ihr immer aktuell im Farbstoff Discord-Channel #news-bugs-links-helper. 
 
