@@ -1,5 +1,5 @@
 - [Notes](#notes)
-- [How do I install the newest version of the RSLHelper?](#neue_version)
+- [How do I use the newest version of the RSLHelper?](#neue_version)
 - [I get a socket message as I am updating. What should I do?](#socket_fehler)
 - [I get a code 5 error, when I start the helper. What now?](#code5_fehler)
 - [My antivirus gives a warning, there is a virus or trojan in the updater. Is it secure?](#sicherheit)
