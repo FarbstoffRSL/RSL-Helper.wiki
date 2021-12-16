@@ -5,6 +5,7 @@
 - [My antivirus gives a warning, there is a virus or trojan in the updater. Is it secure?](#sicherheit)
 - [My browser locks the download. What now?](#herunterladen)
 - [I get a "not logged in" or "Nicht eingeloggt" message, if I use the updater.](#nicht_eingeloggt)
+- [I don't have a rslhelper.exe in my folder, but a rslhelpernew.exe. Is this correct?](#rslhelpernew)
 - [I started the helper, but it says "No champion data". What did I do wrong?](#keine_helden)
 
 ***
@@ -61,6 +62,11 @@ As said in the anti virus message, a browser also mostly don't like a .exe file.
 ## I get a "not logged in" or "Nicht eingeloggt" message, if I use the updater.
 
 You're using a older version of the updater and did not follow our instructions in this howto. Scroll up and do it again. This time reading it and follow the steps ;)
+
+<a name="rslhelpernew"><a>
+## I don't have a rslhelper.exe in my folder, but a rslhelpernew.exe. Is this correct?
+
+No, it's not correct. It means, the update of the rslhelper.exe got wrong. Mostly its the antivirus, that blocked the updatecopy.exe. Look into the antivirus software and allow the updatecopy.exe to work. After that, rename the rslhelpernew.exe to rslhelper.exe and start again.
 
 <a name="keine_helden"></a>
 - I started the helper, but it says "No champion data". What did I do wrong?
