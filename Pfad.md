@@ -1,4 +1,4 @@
-Wenn Ihr PlariumPlay und Raid im vorgegebenen Standardpfad installiert habt, so wird der RSLHelper diesen erkennen und Raid selbstständig starten. (Als Standard gilt: »c:\users\**username**\appdata\Local\Plarium\plariumPlay\«) Ihr müsst hier also nichts tun.
+Wenn Ihr PlariumPlay und Raid im vorgegebenen Standardpfad installiert habt, so wird der RSLHelper diesen erkennen und Raid selbstständig starten. (Als Standard gilt: »c:\users\\**username**\appdata\Local\Plarium\plariumPlay\«) Ihr müsst hier also nichts tun.
 
 Wenn Ihr PlariumPlay und Raid in einem anderen Pfad installiert habt, dann könnt Ihr im RSLHelper diesen unter den Einstellungen eintragen.
 
