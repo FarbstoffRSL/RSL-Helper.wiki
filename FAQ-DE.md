@@ -66,6 +66,11 @@ Hier gibt es, je nach Browser, immer die Möglichkeit, den Download trotzdem zuz
 
 Dann benutzt Du noch eine alte Version und hast Dich nicht an diese Anleitung gehalten. Bitte scrolle nach oben und befolge die Anweisungen. ;)
 
+<a name="rslhelpernew"><a>
+## Ich habe keine rslhelper.exe in meinem Verzeichnis, aber eine rslhelpernew.exe. Ist das richtig?
+
+Nein, das ist nicht richtig. Das bedeutet, dass das Update der rslhelper.exe nicht geklappt hat. Höchstwahrscheinlich hat ein Antivirus Programm die Ausführung von updatecopy.exe verhindert. Hier also nachsehen und die updatecopy.exe erlauben. Dann die rslhelpernew.exe in rslhelper.exe umbenennen und neu starten.
+
 <a name="keine_helden"></a>
 ## Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?
 
