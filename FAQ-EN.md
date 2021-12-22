@@ -3,6 +3,7 @@
 - [I get a socket message as I am updating. What should I do?](#socket_fehler)
 - [I get a code 5 error, when I start the helper. What now?](#code5_fehler)
 - [My antivirus gives a warning, there is a virus or trojan in the updater. Is it secure?](#sicherheit)
+- [I get errors if I start the helper and it try to update. Why?](#antivirus)
 - [My browser locks the download. What now?](#herunterladen)
 - [I get a "not logged in" or "Nicht eingeloggt" message, if I use the updater.](#nicht_eingeloggt)
 - [I don't have a rslhelper.exe in my folder, but a rslhelpernew.exe. Is this correct?](#rslhelpernew)
@@ -53,6 +54,11 @@ Yes, it is secure. The helper is not certified by Microsoft as it is expensive. 
 
 Farbstoff has never and will never implement any security risks. Last viruscheck: https://www.virustotal.com/gui/file/085432e99869f060185cba8e91c742eb74b3cb897cccdb314346899cdb812017?nocache=1
 
+<a name="antivirus"></a>
+## I get errors if I start the helper and it try to update. Why?
+
+It is most likely that your antivirus software is blocking rslhelper.exe and/or updatecopy.exe. Create an exception for them and start the helper again.
+
 <a name="herunterladen"></a>
 ## My browser locks the download. What now?
 
@@ -72,3 +78,5 @@ No, it's not correct. It means, the update of the rslhelper.exe got wrong. Mostl
 - I started the helper, but it says "No champion data". What did I do wrong?
 
 Just do one run (Campaign or dungeon, as you like) in Raid manualy. After that the helper should get your data.
+
+If that message pops up then you want to do a multi level XP run, please make sure, you have champions of level 1.
