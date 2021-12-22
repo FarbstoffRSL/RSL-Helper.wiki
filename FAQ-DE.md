@@ -3,6 +3,7 @@
 - [Ich bekomme eine Socket Fehlermeldung, was soll ich machen?](#socket_fehler)
 - [Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?](#code5_fehler)
 - [Mein Virenscanner meldet einen Virus oder Trojaner im Helper! Was ist mit meiner Sicherheit?](#sicherheit)
+- [Ich bekomme Zugriffsfehler, wenn ich den Helper starte und dieser updaten will. Warum?](#antivirus)
 - [Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.](#herunterladen)
 - [Ich bekomme immer eine "Not logged in" oder "Nicht eingeloggt" Fehlermeldung, wenn ich den Updater starten will](#nicht_eingeloggt)
 - [Ich habe keine rslhelper.exe in meinem Verzeichnis, aber eine rslhelpernew.exe. Ist das richtig?](#rslhelpernew)
@@ -57,6 +58,11 @@ Letzter Virentest hier: https://www.virustotal.com/gui/file/085432e99869f060185c
 
 Stellt in den Einstellungen Eures Virenscanners eine Ausnahme für rslhelper.exe und updatecopy.exe ein.
 
+<a name="antivirus"></a>
+## Ich bekomme Zugriffsfehler, wenn ich den Helper starte und dieser updaten will. Warum?
+
+Höchstwahrscheinlich blockt Euer Virenscanner die Ausführung von rslhelper.exe und/oder updatecopy.exe. Stellt in Eurem Antivirus Programm eine Ausnahme für die beiden Programme ein und startet dann den RSL Helper erneut.
+
 <a name="herunterladen"></a>
 ## Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.
 
@@ -76,3 +82,5 @@ Nein, das ist nicht richtig. Das bedeutet, dass das Update der rslhelper.exe nic
 ## Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?
 
 Einmal einen Lauf im Raid (Kampagne oder Dungeon, ganz wie Ihr wollt) mit Raid starten. Der Helper holt sich dann die Daten und zeigt diese nach erfolgtem Lauf an.
+
+Sollte diese Meldung im Multi Level XP auftreten, dann überprüft bitte, ob Ihr auch wirklich Champions mit Level 1 zur Verfügung habt.
