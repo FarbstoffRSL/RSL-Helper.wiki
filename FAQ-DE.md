@@ -8,6 +8,7 @@
 - [Ich bekomme immer eine "Not logged in" oder "Nicht eingeloggt" Fehlermeldung, wenn ich den Updater starten will](#nicht_eingeloggt)
 - [Ich habe keine rslhelper.exe in meinem Verzeichnis, aber eine rslhelpernew.exe. Ist das richtig?](#rslhelpernew)
 - [Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?](#keine_helden)
+- [Wenn ich den Helper öffne, stürzt das Spiel und der Helper ab. Was kann ich machen?](#crashes)
 
 
 ***
@@ -84,3 +85,12 @@ Nein, das ist nicht richtig. Das bedeutet, dass das Update der rslhelper.exe nic
 Einmal einen Lauf im Raid (Kampagne oder Dungeon, ganz wie Ihr wollt) mit Raid starten. Der Helper holt sich dann die Daten und zeigt diese nach erfolgtem Lauf an.
 
 Sollte diese Meldung im Multi Level XP auftreten, dann überprüft bitte, ob Ihr auch wirklich Champions mit Level 1 zur Verfügung habt.
+
+<a name="crashes"></a>
+## Wenn ich den Helper öffne, stürzt das Spiel und der Helper ab. Was kann ich machen?
+
+Einige haben das Problem, dass das Spiel abstürzt, wenn der Helper geöffnet wird. Im Moment hilft da nur, RAID und PlariumPlay zu beenden. Danach könnt Ihr den Helper wieder starten.
+
+1. Raid, PlariumPlay und RSL Helper beenden
+2. PlariumPlay öffnen
+3. RSL Helper öffnen
