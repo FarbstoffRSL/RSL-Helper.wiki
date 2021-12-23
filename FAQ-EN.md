@@ -19,9 +19,11 @@ At first: There is no installation routine anymore. Just the RSLHelper itself.
 
 To avoid confusions, please deinstall all older versions of the RSLHelper. This includes shortcuts, links or icons on your desktop or the windows start menu. If there is a shortcut, it could lead to an older version or even a non existent directory.
 
-Now you have to create a new directory for the RSLHelper. You can create it, therever you like. We recommend a directory under your documents (f.e. documents\RSLHelper)
+Now you have to create a new directory for the RSLHelper. You can create it, therever you like but it should be writeable. We recommend a directory under your documents (f.e. documents\RSL_Helper)
 
-It's not a good idea, to put the RSLHelper on a cloud (OneDrive, GoogleDrive, etc.) Cause of the synchronisation there are possibilitys that you get a access failure. And to avoid other conflicts, you should not set the dir in »program files«.
+It's not a good idea, to put the RSLHelper on a cloud (OneDrive, GoogleDrive, etc.) Cause of the synchronisation there are possibilitys that you get a access failure. And to avoid other conflicts, you should not set the dir in »program files« or on your desktop.
+
+And remember: There is no install routine anymore. If you start the rslhelper.exe in a directory, it will download all files and folders into it.
 
 ! Keep the path in mind or note it !
 
@@ -32,7 +34,7 @@ As the routine has changed, there is no initial setup for the helper anymore and
 
 Download the RSLHelper.exe. Mostly it is located under your download directory after the download.
 
-Now you have to copy the RSLHelper.exe in your new directory and start from there with administrator rights. The updater will download all necessary files for using the RSLHelper.
+Now you have to move the RSLHelper.exe in your new directory and start from there with administrator rights. It will download all necessary files for using the RSLHelper.
 
 If the helper starting and working without problems, you are free to create a shortcut again. But remind the new path (as said before!)
 
@@ -40,6 +42,8 @@ If the helper starting and working without problems, you are free to create a sh
 ## I get a socket message as I am updating. What should I do?
 
 This error means, your internet connection is not able to connect to the update server. First off all look into your firewall settings if port 8989 is free. That could also be in your firewall settings of your router. Otherwise you can use a other internet connection (mobile tunnel or vpn).
+
+As in the new version, you should not get this error again.
 
 <a name="code5_fehler"></a>
 ## I get a code 5 error, when I start the helper. What now?
@@ -58,7 +62,7 @@ Farbstoff has never and will never implement any security risks. Last viruscheck
 <a name="antivirus"></a>
 ## I get errors if I start the helper and it try to update. Why?
 
-It is most likely that your antivirus software is blocking rslhelper.exe and/or updatecopy.exe. Create an exception for them and start the helper again.
+It is most likely that your antivirus software is blocking rslhelper.exe. Create an exception for it and start the helper again.
 
 <a name="herunterladen"></a>
 ## My browser locks the download. What now?
@@ -73,7 +77,7 @@ You're using a older version of the updater and did not follow our instructions 
 <a name="rslhelpernew"><a>
 ## I don't have a rslhelper.exe in my folder, but a rslhelpernew.exe. Is this correct?
 
-No, it's not correct. It means, the update of the rslhelper.exe got wrong. Mostly its the antivirus, that blocked the updatecopy.exe. Look into the antivirus software and allow the updatecopy.exe to work. After that, rename the rslhelpernew.exe to rslhelper.exe and start again.
+No, it's not correct. It means, the update of the rslhelper.exe got wrong. Delete rslhelper.exe and rslhelpernew.exe and try again.
 
 <a name="keine_helden"></a>
 ## I started the helper, but it says "No champion data". What did I do wrong?
@@ -88,5 +92,8 @@ If that message pops up then you want to do a multi level XP run, please make su
 Some of you have the problem that the game crashes when starting the tool. Currently only the closing of raid and plarium helps. After that you can restart the helper.
 
 1. Close Raid, PlariumPlay and RSL Helper
-2. Open PlariumPlay
-3. Open RSL Helper
+2. Open RSL Helper
+
+The RSLHelper will open PlariumPlay and Raid afterwards.
+
+! It's very recommended, that the RSLHelper opens PlariumPlay and Raid to avoid another issues !
