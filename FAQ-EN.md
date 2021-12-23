@@ -8,7 +8,7 @@
 - [I get a "not logged in" or "Nicht eingeloggt" message, if I use the updater.](#nicht_eingeloggt)
 - [I don't have a rslhelper.exe in my folder, but a rslhelpernew.exe. Is this correct?](#rslhelpernew)
 - [I started the helper, but it says "No champion data". What did I do wrong?](#keine_helden)
-- [If I open the helper, it crashes the game and itself. What can I do?] (#crashes)
+- [If I open the helper, it crashes the game and itself. What can I do?](#crashes)
 
 ***
 
