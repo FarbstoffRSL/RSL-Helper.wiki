@@ -8,6 +8,7 @@
 - [I get a "not logged in" or "Nicht eingeloggt" message, if I use the updater.](#nicht_eingeloggt)
 - [I don't have a rslhelper.exe in my folder, but a rslhelpernew.exe. Is this correct?](#rslhelpernew)
 - [I started the helper, but it says "No champion data". What did I do wrong?](#keine_helden)
+- [If I open the helper, it crashes the game and itself. What can I do?] (#crashes)
 
 ***
 
@@ -75,8 +76,17 @@ You're using a older version of the updater and did not follow our instructions 
 No, it's not correct. It means, the update of the rslhelper.exe got wrong. Mostly its the antivirus, that blocked the updatecopy.exe. Look into the antivirus software and allow the updatecopy.exe to work. After that, rename the rslhelpernew.exe to rslhelper.exe and start again.
 
 <a name="keine_helden"></a>
-- I started the helper, but it says "No champion data". What did I do wrong?
+## I started the helper, but it says "No champion data". What did I do wrong?
 
 Just do one run (Campaign or dungeon, as you like) in Raid manualy. After that the helper should get your data.
 
 If that message pops up then you want to do a multi level XP run, please make sure, you have champions of level 1.
+
+<a name="crashes"></a>
+## If I open the helper, it crashes the game and itself. What can I do?] (#crashes)
+
+Some of you have the problem that the game crashes when starting the tool. Currently only the closing of raid and plarium helps. After that you can restart the helper.
+
+1. Close Raid, PlariumPlay and RSL Helper
+2. Open PlariumPlay
+3. Open RSL Helper
