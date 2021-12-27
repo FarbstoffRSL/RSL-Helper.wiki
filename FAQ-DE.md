@@ -32,7 +32,7 @@ Keine gute Idee ist es, den Helper auf ein Cloudlaufwerk zu installieren (OneDri
 
 Ihr braucht nur noch die RSLHelper.exe. Es gibt kein Initial-Setup und auch keinen Updater mehr. Die neueste Version findet Ihr immer aktuell im Farbstoff Discord-Channel #news-bugs-links-helper. 
 
-Diese ladet ihr herunter. Bei den meisten wird er wahrscheinlich im Download Verzeichnis abgelegt.
+Diese ladet ihr herunter. Bei den meisten wird er wahrscheinlich im Download Verzeichnis abgelegt. Es kann durchaus sein, dass die Version im Download eine veraltete ist. Das macht aber nichts, da sich der Helper beim erste Start selbst updatet.
 
 Ihr kopiert nun die RSLHelper.exe in das von Euch neu erstellte Verzeichnis. Dann startet Ihr direkt aus diesem Verzeichnis den Helper als Admin und der wird nun alle Dateien herunterladen, die für den RSLHelper notwendig sind. Er wird auch updaten, sich selbstständig schließen und neu starten.
 
@@ -62,7 +62,7 @@ Stellt in den Einstellungen Eures Virenscanners eine Ausnahme für rslhelper.exe
 <a name="antivirus"></a>
 ## Ich bekomme Zugriffsfehler, wenn ich den Helper starte und dieser updaten will. Warum?
 
-Höchstwahrscheinlich blockt Euer Virenscanner die Ausführung von rslhelper.exe und/oder updatecopy.exe. Stellt in Eurem Antivirus Programm eine Ausnahme für die beiden Programme ein und startet dann den RSL Helper erneut.
+Höchstwahrscheinlich blockt Euer Virenscanner die Ausführung von rslhelper.exe. Stellt in Eurem Antivirus Programm eine Ausnahme für das Programm ein und startet dann den RSL Helper erneut.
 
 <a name="herunterladen"></a>
 ## Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.
