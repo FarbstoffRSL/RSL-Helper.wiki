@@ -1,4 +1,5 @@
 - [Notes](#notes)
+- [Requirements](#voraussetzung)
 - [How do I use the newest version of the RSLHelper?](#neue_version)
 - [I get a socket message as I am updating. What should I do?](#socket_fehler)
 - [I get a code 5 error, when I start the helper. What now?](#code5_fehler)
@@ -26,6 +27,13 @@ It's not a good idea, to put the RSLHelper on a cloud (OneDrive, GoogleDrive, et
 And remember: There is no install routine anymore. If you start the rslhelper.exe in a directory, it will download all files and folders into it.
 
 ! Keep the path in mind or note it !
+
+<a name="voraussetzung"></a>
+## Requirements
+
+For the RSLHelper to function you need the Visual C++ redist package. You can download it free from Microsoft.
+
+The latest package you can get here: https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170
 
 <a name="neue_version"></a>
 ## How do I use the newest version of the RSLHelper?
