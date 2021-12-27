@@ -1,4 +1,5 @@
 - [Wichtiges!](#wichtig)
+- [Voraussetzungen](#voraussetzung)
 - [Wie starte ich nun die neueste Version des Helpers?](#neue_version)
 - [Ich bekomme eine Socket Fehlermeldung, was soll ich machen?](#socket_fehler)
 - [Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?](#code5_fehler)
@@ -26,6 +27,13 @@ Nun erstellt Ihr ein Verzeichnis für Euren neuen Helper. Dieser Dateipfad ist E
 Keine gute Idee ist es, den Helper auf ein Cloudlaufwerk zu installieren (OneDrive, GoogleDrive, etc.) Da hier durch die Synchronisation Zugriffsfehler auftreten können. Legt das Verzeichnis auch nicht auf dem Desktop an. Und im Programme Verzeichnis solltet Ihr den Helper auch nicht ablegen.
 
 ! Merkt Euch dieses Verzeichnis oder schreibt es auf !
+
+<a name="voraussetzung"></a>
+## Voraussetzungen
+
+Ihr benötigt für die Funktion des RSLHelper das Visual C++ Redist Packet, welches Ihr von Microsoft kostenlos downloaden könnt. Nach der Installation bitte den PCs neu starten. 
+
+Das C++ Runtime Packet bekommt Ihr hier: https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170
 
 <a name="neue_version"></a>
 ## Wie starte ich nun die neueste Version des Helpers?
