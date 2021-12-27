@@ -77,7 +77,7 @@ Dann benutzt Du noch eine alte Version und hast Dich nicht an diese Anleitung ge
 <a name="rslhelpernew"><a>
 ## Ich habe keine rslhelper.exe in meinem Verzeichnis, aber eine rslhelpernew.exe. Ist das richtig?
 
-Nein, das ist nicht richtig. Das bedeutet, dass das Update der rslhelper.exe nicht geklappt hat. Höchstwahrscheinlich hat ein Antivirus Programm die Ausführung von updatecopy.exe verhindert. Hier also nachsehen und die updatecopy.exe erlauben. Dann die rslhelpernew.exe in rslhelper.exe umbenennen und neu starten.
+Nein, das ist nicht richtig. Das bedeutet, dass das Update der rslhelper.exe nicht geklappt hat. Meist liegt das an fehlenden Rechten für die finishupdate.bat
 
 <a name="keine_helden"></a>
 ## Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?
@@ -92,5 +92,6 @@ Sollte diese Meldung im Multi Level XP auftreten, dann überprüft bitte, ob Ihr
 Einige haben das Problem, dass das Spiel abstürzt, wenn der Helper geöffnet wird. Im Moment hilft da nur, RAID und PlariumPlay zu beenden. Danach könnt Ihr den Helper wieder starten.
 
 1. Raid, PlariumPlay und RSL Helper beenden
-2. PlariumPlay öffnen
-3. RSL Helper öffnen
+2. RSL Helper öffnen
+
+Dies muss bei jedem Neustart geschehen.
