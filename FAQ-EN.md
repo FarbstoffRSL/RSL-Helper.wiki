@@ -1,6 +1,8 @@
 - [Notes](#notes)
 - [Requirements](#voraussetzung)
 - [How do I use the newest version of the RSLHelper?](#neue_version)
+- [The update is going wrong. What can I do?](#update)
+- [I startet the helper, but the game will not start. What is wrong?](#start)
 - [I get a socket message as I am updating. What should I do?](#socket_fehler)
 - [I get a code 5 error, when I start the helper. What now?](#code5_fehler)
 - [My antivirus gives a warning, there is a virus or trojan in the updater. Is it secure?](#sicherheit)
@@ -45,6 +47,16 @@ Download the RSLHelper.exe. Mostly it is located under your download directory a
 Now you have to move the RSLHelper.exe in your new directory and start from there with administrator rights. It will download all necessary files for using the RSLHelper.
 
 If the helper starting and working without problems, you are free to create a shortcut again. But remind the new path (as said before!)
+
+<a name="update"></a>
+## The update is going wrong. What can I do?
+
+Close the helper and start the »finishupdate.bat«". The batch file will delete the old rslhelper.exe, rename the rslhelpernew.exe and start the RSLHelper afterwards.
+
+<a name="start></a>
+## I startet the helper, but the game will not start. What is wrong?
+
+From time to time, PlariumPlay needs a long time to start. Give it 5 minutes. If it has not startet, close the RSLHelper and try again.
 
 <a name="socket_fehler"></a>
 ## I get a socket message as I am updating. What should I do?
