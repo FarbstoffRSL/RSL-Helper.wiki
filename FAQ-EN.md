@@ -1,6 +1,7 @@
 - [Notes](#notes)
 - [Requirements](#voraussetzung)
 - [How do I use the newest version of the RSLHelper?](#neue_version)
+- [How to start the RSLHelper as admin](#rights)
 - [The update is going wrong. What can I do?](#update)
 - [I startet the helper, but the game will not start. What is wrong?](#start)
 - [I get a socket message as I am updating. What should I do?](#socket_fehler)
@@ -47,6 +48,13 @@ Download the RSLHelper.exe. Mostly it is located under your download directory a
 Now you have to move the RSLHelper.exe in your new directory and start from there with administrator rights. It will download all necessary files for using the RSLHelper.
 
 If the helper starting and working without problems, you are free to create a shortcut again. But remind the new path (as said before!)
+
+<a name="rights"></a>
+## How to start the RSLHelper as admin
+
+Open the rslhelper.exe properties. Choose the tab »Compatibility« and the check the box »Run this program as an administrator«. Click »Ok«.
+
+![](https://github.com/FarbstoffRSL/RSL-Helper/blob/master/adminrights.jpg)
 
 <a name="update"></a>
 ## The update is going wrong. What can I do?
