@@ -1,6 +1,7 @@
 - [Wichtiges!](#wichtig)
 - [Voraussetzungen](#voraussetzung)
 - [Wie starte ich nun die neueste Version des Helpers?](#neue_version)
+- [Wie lege ich die Adminrechte fest?](#rechte)
 - [Das Update hat nicht funktioniert. Was soll ich tun?](#update)
 - [Der RSLHelper läuft, aber das Spiel startet nicht. Was ist da los?](#start)
 - [Ich bekomme eine Socket Fehlermeldung, was soll ich machen?](#socket_fehler)
@@ -47,6 +48,13 @@ Diese ladet ihr herunter. Bei den meisten wird er wahrscheinlich im Download Ver
 Ihr kopiert nun die RSLHelper.exe in das von Euch neu erstellte Verzeichnis. Dann startet Ihr direkt aus diesem Verzeichnis den Helper als Admin und der wird nun alle Dateien herunterladen, die für den RSLHelper notwendig sind. Er wird auch updaten, sich selbstständig schließen und neu starten.
 
 Wenn der Helper einwandfrei arbeitet, könnt Ihr Euch natürlich einen neuen Shortcut anlegen. Das Verzeichnis habt Ihr Euch ja gemerkt!
+
+<a name="rechte"></a>
+## Wie lege ich die Adminrechte fest?
+
+Ihr öffnet die Eigenschaften der rslhelper.exe, geht auf den Karteireiter »Kompatibilität« und setzt den Haken bei »Programm als Administrator ausführen«. Dann bestätigt ihr die Einstellungen.
+
+![](https://github.com/FarbstoffRSL/RSL-Helper/blob/master/adminrechte.jpg)
 
 <a name="update"></a>
 ## Das Update hat nicht funktioniert. Was soll ich tun?
