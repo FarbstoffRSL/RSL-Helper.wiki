@@ -1,6 +1,8 @@
 - [Wichtiges!](#wichtig)
 - [Voraussetzungen](#voraussetzung)
 - [Wie starte ich nun die neueste Version des Helpers?](#neue_version)
+- [Das Update hat nicht funktioniert. Was soll ich tun?](#update)
+- [Der RSLHelper läuft, aber das Spiel startet nicht. Was ist da los?](#start)
 - [Ich bekomme eine Socket Fehlermeldung, was soll ich machen?](#socket_fehler)
 - [Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?](#code5_fehler)
 - [Mein Virenscanner meldet einen Virus oder Trojaner im Helper! Was ist mit meiner Sicherheit?](#sicherheit)
@@ -45,6 +47,16 @@ Diese ladet ihr herunter. Bei den meisten wird er wahrscheinlich im Download Ver
 Ihr kopiert nun die RSLHelper.exe in das von Euch neu erstellte Verzeichnis. Dann startet Ihr direkt aus diesem Verzeichnis den Helper als Admin und der wird nun alle Dateien herunterladen, die für den RSLHelper notwendig sind. Er wird auch updaten, sich selbstständig schließen und neu starten.
 
 Wenn der Helper einwandfrei arbeitet, könnt Ihr Euch natürlich einen neuen Shortcut anlegen. Das Verzeichnis habt Ihr Euch ja gemerkt!
+
+<a name="update"></a>
+## Das Update hat nicht funktioniert. Was soll ich tun?
+
+Schließ den RSLHelper und starte die »finishupdate.bat«". Diese Batchdatei löscht die alte rslhelper.exe, benennt die rslhelpernew.exe um und startet anschließend den RSLHelper.
+
+<a name="start></a>
+## Der RSLHelper läuft, aber das Spiel startet nicht. Was ist da los?
+
+Es kann vorkommen, dass der Start von PlariumPlay sehr lange braucht. Wartet etwa 5 Minuten ab. Ist das Spiel dann noch nicht gestartet, schließt den RSLHelper und startet ihn erneut.
 
 <a name="socket_fehler"></a>
 ## Ich bekomme eine Socket Fehlermeldung, was soll ich machen?
