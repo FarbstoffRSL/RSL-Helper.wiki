@@ -13,6 +13,7 @@
 - [Ich habe keine rslhelper.exe in meinem Verzeichnis, aber eine rslhelpernew.exe. Ist das richtig?](#rslhelpernew)
 - [Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?](#keine_helden)
 - [Wenn ich den Helper öffne, stürzt das Spiel und der Helper ab. Was kann ich machen?](#crashes)
+- [Der Helper startet, aber ich bekomme keine Daten vom Spiel. Und nun?](#waittime)
 
 
 ***
@@ -123,3 +124,16 @@ Einige haben das Problem, dass das Spiel abstürzt, wenn der Helper geöffnet wi
 2. RSL Helper öffnen
 
 Dies muss bei jedem Neustart geschehen.
+
+<a name="waittime"></a>
+## Der Helper startet, aber ich bekomme keine Daten vom Spiel. Und nun?
+
+Bitten den Helper, Raid und PlariumPlay schließen. Dann in das Verzeichnis Dokumente\RSLHelper\Config wechseln und die rslhelper.ini mit einem Texteditor öffnen.
+
+Unter dem Punkt [Raid] sollte ein Eintrag sein:
+
+StartWaitTime=1000
+
+Sollte diese Zeile nicht dort stehen, dann kann diese einfach hinzugefügt werden.
+
+Dieser Wert kann in 500er Schritten erhöht werden, bis die Champs beim Start des Helpers angezeigt werden.
