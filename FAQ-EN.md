@@ -13,6 +13,7 @@
 - [I don't have a rslhelper.exe in my folder, but a rslhelpernew.exe. Is this correct?](#rslhelpernew)
 - [I started the helper, but it says "No champion data". What did I do wrong?](#keine_helden)
 - [If I open the helper, it crashes the game and itself. What can I do?](#crashes)
+- [The helper is starting, but I get no champs data. What to do?](#starttime)
 
 ***
 
@@ -125,3 +126,16 @@ Some of you have the problem that the game crashes when starting the tool. Curre
 The RSLHelper will open PlariumPlay and Raid afterwards.
 
 ! It's very recommended, that the RSLHelper opens PlariumPlay and Raid to avoid another issues !
+
+<a name="starttime></a>
+## The helper is starting, but I get no champs data. What to do?
+
+Close rslhelper, raid and plariumplay. Go to the folder documents\RSLHelper\Config and open the rslhelper.ini with a texteditor.
+
+There should be a entry under the point [Raid]:
+
+StartWaitTime=1000
+
+If it is not, you can write it in.
+
+Raise the time in steps of 500 (1500,2000, etc), till the champion pictures will be shown. 
