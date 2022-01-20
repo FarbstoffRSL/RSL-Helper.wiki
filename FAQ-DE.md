@@ -1,19 +1,16 @@
 - [Wichtiges!](#wichtig)
 - [Voraussetzungen](#voraussetzung)
-- [Wie starte ich nun die neueste Version des Helpers?](#neue_version)
+- [Installation des Helpers.](#neue_version)
 - [Wie lege ich die Adminrechte fest?](#rechte)
 - [Das Update hat nicht funktioniert. Was soll ich tun?](#update)
 - [Der RSLHelper läuft, aber das Spiel startet nicht. Was ist da los?](#start)
 - [Ich bekomme eine Socket Fehlermeldung, was soll ich machen?](#socket_fehler)
 - [Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?](#code5_fehler)
 - [Mein Virenscanner meldet einen Virus oder Trojaner im Helper! Was ist mit meiner Sicherheit?](#sicherheit)
-- [Ich bekomme Zugriffsfehler, wenn ich den Helper starte und dieser updaten will. Warum?](#antivirus)
 - [Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.](#herunterladen)
 - [Ich bekomme immer eine "Not logged in" oder "Nicht eingeloggt" Fehlermeldung, wenn ich den Updater starten will](#nicht_eingeloggt)
-- [Ich habe keine rslhelper.exe in meinem Verzeichnis, aber eine rslhelpernew.exe. Ist das richtig?](#rslhelpernew)
 - [Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?](#keine_helden)
 - [Wenn ich den Helper öffne, stürzt das Spiel und der Helper ab. Was kann ich machen?](#crashes)
-- [Der Helper startet, aber ich bekomme keine Daten vom Spiel. Und nun?](#waittime)
 
 
 ***
@@ -21,16 +18,10 @@
 <a name="wichtig"></a>
 ## Wichtig!
 
-Es gibt keinen Installationsprozess mehr. Die rslhelper.exe ist der RSLHelper and lädt einmalig (oder nach einem Update) die Daten herunter, die er benötigt.
+Es gibt nun keinen Update Server mehr, da dieser von einem Individuum angegriffen wurde und damit abgeschaltet wurde.
 
-Um Konfusionen zu vermeiden, deinstalliert bitte alle alten Versionen. Dazu gehört auch, dass Ihr einen evtl. vorhandenen Shortcut, Link oder Icon auf Eurem Desktop oder unter dem Startmenü von Windows löscht. Dieser ist von einer alten Version und zeigt damit auf eine veraltete Helper-Version oder sogar auf ein nicht mehr existentes Verzeichnis.
+Der Download erfolgt jetzt wieder über ein Google Drive.
 
-Nun erstellt Ihr ein Verzeichnis für Euren neuen Helper. Dieser Dateipfad ist Euch freigestellt, wir empfehlen allerdings ein Verzeichnis unter Dokumente.
-(z.B. Dokumente\RSL_Helper)
-
-Keine gute Idee ist es, den Helper auf ein Cloudlaufwerk zu installieren (OneDrive, GoogleDrive, etc.) Da hier durch die Synchronisation Zugriffsfehler auftreten können. Legt das Verzeichnis auch nicht auf dem Desktop an. Und im Programme Verzeichnis solltet Ihr den Helper auch nicht ablegen.
-
-! Merkt Euch dieses Verzeichnis oder schreibt es auf !
 
 <a name="voraussetzung"></a>
 ## Voraussetzungen
@@ -40,37 +31,34 @@ Ihr benötigt für die Funktion des RSLHelper das Visual C++ Redist Packet, welc
 Das C++ Runtime Packet bekommt Ihr hier: https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170
 
 <a name="neue_version"></a>
-## Wie starte ich nun die neueste Version des Helpers?
+## Installation des Helpers
 
-Ihr braucht nur noch die RSLHelper.exe. Es gibt kein Initial-Setup und auch keinen Updater mehr. Die neueste Version findet Ihr immer aktuell im Farbstoff Discord-Channel #news-bugs-links-helper. 
+Das Initial Setup vom RSL Helper könnt Ihr Euch aus dem Discord von Farbstoff herunterladen. Dort bekommt Ihr auch immer die neueste Version.
 
-Diese ladet ihr herunter. Bei den meisten wird er wahrscheinlich im Download Verzeichnis abgelegt. Es kann durchaus sein, dass die Version im Download eine veraltete ist. Das macht aber nichts, da sich der Helper beim erste Start selbst updatet.
+Die Datei liegt auf einem Google Drive. Dieses kann, je nach Downloadzahl, überlastet sein. Dann loggt Ihr euch einfach mit einem Google Account ein. Wenn Ihr den nicht habt, dann müsst Ihr leider warten, bis die Datei wieder zur Verfügung steht.
 
-Ihr kopiert nun die RSLHelper.exe in das von Euch neu erstellte Verzeichnis. Dann startet Ihr direkt aus diesem Verzeichnis den Helper als Admin und der wird nun alle Dateien herunterladen, die für den RSLHelper notwendig sind. Er wird auch updaten, sich selbstständig schließen und neu starten.
-
-Wenn der Helper einwandfrei arbeitet, könnt Ihr Euch natürlich einen neuen Shortcut anlegen. Das Verzeichnis habt Ihr Euch ja gemerkt!
+Mit einem Doppelklick auf die Datei startet der Installationsprozess.
 
 <a name="rechte"></a>
 ## Wie lege ich die Adminrechte fest?
+
+Der Start des Helpers sollte mit administrativen Rechten erfolgen. Diese übergebt Ihr am besten auf folgende Art und Weise:
 
 Ihr öffnet die Eigenschaften der rslhelper.exe, geht auf den Karteireiter »Kompatibilität« und setzt den Haken bei »Programm als Administrator ausführen«. Dann bestätigt ihr die Einstellungen.
 
 ![](https://github.com/FarbstoffRSL/RSL-Helper/blob/master/adminrechte.jpg)
 
 <a name="update"></a>
-## Das Update hat nicht funktioniert. Was soll ich tun?
+## Ich will den Helper updaten, was ist zu tun?
 
-Schließ den RSLHelper und starte die »finishupdate.bat«". Diese Batchdatei löscht die alte rslhelper.exe, benennt die rslhelpernew.exe um und startet anschließend den RSLHelper.
+Wenn Ihr den Helper bereits installiert habt und es gibt keine neue Version, in der neue Bilder oder anderes enthalten sind, dann ladet Euch die kleine Datei von Google herunter.
+
+Diese könnt Ihr dann, bei geschlossenem Helper, einfach über die bereits bestehende Datei kopieren und damit ersetzen.
 
 <a name="start></a>
 ## Der RSLHelper läuft, aber das Spiel startet nicht. Was ist da los?
 
 Es kann vorkommen, dass der Start von PlariumPlay sehr lange braucht. Wartet etwa 5 Minuten ab. Ist das Spiel dann noch nicht gestartet, schließt den RSLHelper und startet ihn erneut.
-
-<a name="socket_fehler"></a>
-## Ich bekomme eine Socket Fehlermeldung, was soll ich machen?
-
-Diese Fehlermeldung besagt, dass Ihr ein Problem mit der Verbindung zum Update Server habt und diesen dadurch schwerer oder, in Einzelfällen, gar nicht erreichen könnt. Überprüft bitte, ob in Euren Firewalleinstellungen der Port 8989 freigeschaltet ist. Das kann auch in den Einstellungen Eures Routers so sein. Alternativ dazu könnt Ihr eine andere Internetverbindung aufbauen (z.B. Handy-Tunnel oder VPN) und es dann noch einmal versuchen.
 
 <a name="code5_fehler"></a>
 ## Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?
@@ -82,16 +70,11 @@ Das C++ Runtime Packet bekommt Ihr hier: https://docs.microsoft.com/en-us/cpp/wi
 <a name="sicherheit"></a>
 ## Mein Virenscanner meldet einen Virus oder Trojaner im Helper! Was ist mit meiner Sicherheit?
 
-Da der Helper als .exe heruntergeladen wird, springen Virenscanner gern darauf an und melden vermeintliche Viren oder Trojaner. Der Helper ist natürlich nicht von Microsoft verifiziert, das würde Unsummen kosten. Hier müsst Ihr Eurem Virusprogramm beibringen, dieses Programm bzw. die Programme trotzdem zuzulassen. Farbstoff hat nie und wird nie einen Trojaner oder Virus einbauen.
+Die Installationsdatei oder auch die kleine rslhelper.exe kann eine Fehlermeldung Eures Virenscanners hervorbringen. Der Helper ist natürlich nicht von Microsoft verifiziert, das würde Unsummen kosten. Hier müsst Ihr Eurem Virusprogramm beibringen, dieses Programm bzw. die Programme trotzdem zuzulassen. Farbstoff hat nie und wird nie einen Trojaner oder Virus einbauen.
 
 Letzter Virentest hier: https://www.virustotal.com/gui/file/085432e99869f060185cba8e91c742eb74b3cb897cccdb314346899cdb812017?nocache=1
 
-Stellt in den Einstellungen Eures Virenscanners eine Ausnahme für rslhelper.exe und updatecopy.exe ein.
-
-<a name="antivirus"></a>
-## Ich bekomme Zugriffsfehler, wenn ich den Helper starte und dieser updaten will. Warum?
-
-Höchstwahrscheinlich blockt Euer Virenscanner die Ausführung von rslhelper.exe. Stellt in Eurem Antivirus Programm eine Ausnahme für das Programm ein und startet dann den RSL Helper erneut.
+Stellt in den Einstellungen Eures Virenscanners eine Ausnahme für die Dateien ein.
 
 <a name="herunterladen"></a>
 ## Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.
@@ -102,11 +85,6 @@ Hier gibt es, je nach Browser, immer die Möglichkeit, den Download trotzdem zuz
 ## Ich bekomme immer eine "Not logged in" oder "Nicht eingeloggt" Fehlermeldung, wenn ich den Updater starten will
 
 Dann benutzt Du noch eine alte Version und hast Dich nicht an diese Anleitung gehalten. Bitte scrolle nach oben und befolge die Anweisungen. ;)
-
-<a name="rslhelpernew"><a>
-## Ich habe keine rslhelper.exe in meinem Verzeichnis, aber eine rslhelpernew.exe. Ist das richtig?
-
-Nein, das ist nicht richtig. Das bedeutet, dass das Update der rslhelper.exe nicht geklappt hat. Meist liegt das an fehlenden Rechten für die finishupdate.bat
 
 <a name="keine_helden"></a>
 ## Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?
@@ -124,16 +102,3 @@ Einige haben das Problem, dass das Spiel abstürzt, wenn der Helper geöffnet wi
 2. RSL Helper öffnen
 
 Dies muss bei jedem Neustart geschehen.
-
-<a name="waittime"></a>
-## Der Helper startet, aber ich bekomme keine Daten vom Spiel. Und nun?
-
-Bitten den Helper, Raid und PlariumPlay schließen. Dann in das Verzeichnis Dokumente\RSLHelper\Config wechseln und die rslhelper.ini mit einem Texteditor öffnen.
-
-Unter dem Punkt [Raid] sollte ein Eintrag sein:
-
-StartWaitTime=1000
-
-Sollte diese Zeile nicht dort stehen, dann kann diese einfach hinzugefügt werden.
-
-Dieser Wert kann in 500er Schritten erhöht werden, bis die Champs beim Start des Helpers angezeigt werden.
