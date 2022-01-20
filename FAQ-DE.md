@@ -2,7 +2,8 @@
 - [Voraussetzungen](#voraussetzung)
 - [Installation des Helpers.](#neue_version)
 - [Wie lege ich die Adminrechte fest?](#rechte)
-- [Das Update hat nicht funktioniert. Was soll ich tun?](#update)
+- [Ich will den Helper updaten. Was soll ich tun?](#update)
+- [Ich bekomme einen "Winsock - Connection refused" Fehler, wenn ich updaten will.](#noupdate)
 - [Der RSLHelper läuft, aber das Spiel startet nicht. Was ist da los?](#start)
 - [Ich bekomme eine Socket Fehlermeldung, was soll ich machen?](#socket_fehler)
 - [Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?](#code5_fehler)
@@ -49,11 +50,16 @@ Ihr öffnet die Eigenschaften der rslhelper.exe, geht auf den Karteireiter »Kom
 ![](https://github.com/FarbstoffRSL/RSL-Helper/blob/master/adminrechte.jpg)
 
 <a name="update"></a>
-## Ich will den Helper updaten, was ist zu tun?
+## Ich will den Helper updaten. Was soll ich tun?
 
 Wenn Ihr den Helper bereits installiert habt und es gibt keine neue Version, in der neue Bilder oder anderes enthalten sind, dann ladet Euch die kleine Datei von Google herunter.
 
 Diese könnt Ihr dann, bei geschlossenem Helper, einfach über die bereits bestehende Datei kopieren und damit ersetzen.
+
+<a name="noupdate"></a>
+## Ich bekomme einen "Winsock - Connection refused" Fehler, wenn ich updaten will.
+
+Der Updateserver ist abgeschaltet. Bitte die neue Version nutzen.
 
 <a name="start></a>
 ## Der RSLHelper läuft, aber das Spiel startet nicht. Was ist da los?
