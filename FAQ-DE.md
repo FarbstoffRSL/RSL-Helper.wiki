@@ -5,14 +5,12 @@
 - [Ich will den Helper updaten. Was soll ich tun?](#update)
 - [Ich bekomme einen "Winsock - Connection refused" Fehler, wenn ich updaten will.](#noupdate)
 - [Der RSLHelper läuft, aber das Spiel startet nicht. Was ist da los?](#start)
-- [Ich bekomme eine Socket Fehlermeldung, was soll ich machen?](#socket_fehler)
 - [Ich bekomme beim Start des Helpers eine Code 5 Fehlermeldung. Was nun?](#code5_fehler)
 - [Mein Virenscanner meldet einen Virus oder Trojaner im Helper! Was ist mit meiner Sicherheit?](#sicherheit)
 - [Ich kann die Datei nicht herunterladen. Mein Browser sagt immer, dass das eine unsichere Datei ist.](#herunterladen)
 - [Ich bekomme immer eine "Not logged in" oder "Nicht eingeloggt" Fehlermeldung, wenn ich den Updater starten will](#nicht_eingeloggt)
 - [Ich habe den Helper gestartet, er sagt aber "No champion data". Was mache ich falsch?](#keine_helden)
 - [Wenn ich den Helper öffne, stürzt das Spiel und der Helper ab. Was kann ich machen?](#crashes)
-
 
 ***
 
@@ -22,7 +20,6 @@
 Es gibt nun keinen Update Server mehr, da dieser von einem Individuum angegriffen wurde und damit abgeschaltet wurde.
 
 Der Download erfolgt jetzt wieder über ein Google Drive.
-
 
 <a name="voraussetzung"></a>
 ## Voraussetzungen
