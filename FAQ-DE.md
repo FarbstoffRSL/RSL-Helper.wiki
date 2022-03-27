@@ -44,7 +44,7 @@ Der Start des Helpers sollte mit administrativen Rechten erfolgen. Diese überge
 
 Ihr öffnet die Eigenschaften der rslhelper.exe, geht auf den Karteireiter »Kompatibilität« und setzt den Haken bei »Programm als Administrator ausführen«. Dann bestätigt ihr die Einstellungen.
 
-![rechte](https://raw.githubusercontent.com/Dwza/Farbstoff-RSL-Helper/assets/adminrechte.jpg)
+![rechte](https://raw.githubusercontent.com/Dwza/Farbstoff-RSL-Helper/assets/FAQ/adminrechte.jpg)
 
 <a name="update"></a>
 ## Ich will den Helper updaten. Was soll ich tun?
