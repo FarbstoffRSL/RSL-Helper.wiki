@@ -43,7 +43,7 @@ You start the installation with a doubleclick on the initial setup.
 
 Open the rslhelper.exe properties. Choose the tab »Compatibility« and the check the box »Run this program as an administrator«. Click »Ok«.
 
-![](https://github.com/FarbstoffRSL/RSL-Helper/blob/master/adminrights.jpg)
+![](https://raw.githubusercontent.com/Dwza/Farbstoff-RSL-Helper/assets/FAQ/adminrights.jpg)
 
 <a name="update"></a>
 ## I want to update the RSL Helper. What should I do?
@@ -57,7 +57,7 @@ After the download, close the helper and copy it over your rslhelper.exe to repl
 
 The update server is shut down. Please use the latest version.
 
-<a name="start></a>
+<a name="start"></a>
 ## I startet the helper, but the game will not start. What is wrong?
 
 From time to time, PlariumPlay needs a long time to start. Give it 5 minutes. If it has not startet, close the RSLHelper and try again.
