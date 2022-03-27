@@ -58,7 +58,7 @@ Diese könnt Ihr dann, bei geschlossenem Helper, einfach über die bereits beste
 
 Der Updateserver ist abgeschaltet. Bitte die neue Version nutzen.
 
-<a name="start></a>
+<a name="start"></a>
 ## Der RSLHelper läuft, aber das Spiel startet nicht. Was ist da los?
 
 Es kann vorkommen, dass der Start von PlariumPlay sehr lange braucht. Wartet etwa 5 Minuten ab. Ist das Spiel dann noch nicht gestartet, schließt den RSLHelper und startet ihn erneut.
