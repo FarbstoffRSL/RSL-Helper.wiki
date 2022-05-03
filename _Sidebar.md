@@ -15,5 +15,7 @@
 * [Event Tracker](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Event-Tracker)
 * **Errormanagement**
   * [Path](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Path)
+* [Errors & Solutions](https://github.com/FarbstoffRSL/RSL-Helper/wiki/Errors)
+
 
 
