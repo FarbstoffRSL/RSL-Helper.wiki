@@ -16,3 +16,6 @@ To do so, you can run the command from Windows Run:
 * Paste this to the opening Window  
 `cmd /c "rename %appdata%\RslHelper\Config\RSLHelper.ini RSLHelper_bkup.ini"`
 * Press `Run`
+
+## WARNING
+You are running these commands at your own risk. We will take no responsability.
