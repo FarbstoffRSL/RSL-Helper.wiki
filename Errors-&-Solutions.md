@@ -18,4 +18,4 @@ To do so, you can run the command from Windows Run:
 * Press `Run`
 
 ## WARNING
-You are running these commands at your own risk. We will take no responsability.
+**You are running these commands at your own risk. We will take no responsability.**
