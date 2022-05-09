@@ -4,7 +4,8 @@ A new window named `Run` will open.
 
 ### Step 2:
 Type: `%appdata%\RslHelper\Config\RSLHelper.ini` or copy paste it from here.  
-A Texteditor will open. Now search for the line:  
+A Texteditor will open. In some cases you will be asked what programm you want to use to open this file. Choose editor.  
+Now search for the line:  
 
     chkStartTimer=1
 
