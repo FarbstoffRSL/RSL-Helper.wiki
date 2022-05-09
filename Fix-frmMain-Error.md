@@ -1,5 +1,5 @@
 ### Step 1:  
-Go to you Desktop and press `WIN` + `R`  
+Go to your Desktop and press `WIN` + `R`  
 A new window named `Run` will open.
 
 ### Step 2:
